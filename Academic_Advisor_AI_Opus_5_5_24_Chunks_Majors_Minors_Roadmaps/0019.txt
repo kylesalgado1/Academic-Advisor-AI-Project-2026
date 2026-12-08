@@ -1,0 +1,29 @@
+ACADEMIC ADVISOR AI — CLAUDE OPUS 5.5 EXECUTION CHUNK 0019
+OPTIONAL MINOR SELECTOR AND MERGED ROADMAP UX
+
+ROLE AND SCOPE
+Continue in the same Academic Advisor AI repository, inspect the existing code, preserve its architecture and already-completed work, and implement only this chunk. Provide fully typed, executable code and isolated tests covering normal, invalid, empty, edge and failure cases. Do not add hosted LLMs, fake catalog facts, placeholder modules, TODOs or direct model access to SQL. Run relevant tests and stop.
+
+OPTIONAL MINOR REQUIREMENTS (APPLY THROUGHOUT)
+- The selected degree plan is one major and an optional minor (default None), both tied to effective Sacramento State catalog rules. Mathematics minor is the initial example, never assume its specific course requirements without verified official evidence.
+- Both views must display the same combined prerequisite graph; represent a shared course once with links to multiple requirement groups. A filter/highlight can distinguish major, minor and shared pathways without changing data.
+- All student coursework stays independent of programs. Adding/removing a minor must recalculate green/orange applicability across major + minor + GE + general electives, while yellow/red remain based on eligibility. Do not double-count the same earned units.
+- University-specific double-use and restrictions must be explicitly verified; absent policies mean needs review, not guessed decisions. SQL-backed deterministic engines own the academic decision. Ollama may discuss options and propose a plan or minor change, but never write academic rules or bypass explicit student confirmation.
+- All plan changes must be reversible and transaction-safe, with persisted selections, source provenance, backend validation, accessible interactions, and tests.
+
+TASK FOR THIS CHUNK
+Add a compact, accessible optional-minor selector to the current profile and roadmap header. Example: Computer Science BS + Mathematics minor, or Health Science BS + Mathematics minor when supported by verified rules.
+- Offer None, Add minor, Change minor, Remove minor; source options from the backend catalog and selected catalog year, never from a hardcoded fake catalog list. Show unavailable programs clearly.
+- Present a preview before changing the degree plan: added requirements, currently completed shared credits, potential uncovered requirements, total distinct units and unresolved policy warnings. Confirm before applying.
+- Preserve student's coursework, starting placement, saved mode, and chat context when changing minor; persist the choice and survive reload.
+- Rebuild both rectangle and circle graph layouts using a single graph model: visually separate major branch, minor branch, shared nodes and prerequisite edges, while avoiding duplicate course nodes. A shared MATH 30 node can satisfy both sets of rules when verified.
+- Support toggling highlighted paths for Major / Minor / Both (default Both), without changing academic status, and animate graph branch introduction/removal plus status changes. View switching never deletes data or affects eligibility.
+- Show independent major, minor and overall audit progress with concise indicators; ensure a completed course remains green if it counts in either program, while true noncounting completed work appears orange. Unknown statuses use an explicit needs-review indicator.
+- Route the optional-minor change through typed backend use cases (not direct SQL from React), and ensure manual touch or chatbot completion still synchronizes both layouts.
+- Tests: absent minor, selecting Mathematics minor, adding/removing/change, canceled preview, stale preview, update failure rollback, shared node once, both layouts, keyboard and touch access, responsive design, reduced motion, major switch with minor retained/revalidated.
+
+ACCEPTANCE
+- Use the existing services, repositories, schema and contracts; extend only where necessary.
+- Keep catalog verification and provenance explicit; no fabricated school policies.
+- Keep deterministic roadmap and degree-audit functionality fully usable without Ollama.
+- Report edited files, test commands and actual results, then stop.

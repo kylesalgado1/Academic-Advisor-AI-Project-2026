@@ -1,0 +1,1323 @@
+{
+ "check": {
+  "can_apply": true,
+  "combination": null,
+  "conflicts": [],
+  "double_use": [],
+  "issues": [],
+  "major": {
+   "catalog_edition_id": 4,
+   "degree_designation": "BS",
+   "kind": "major",
+   "program_edition_id": 7,
+   "program_id": 6,
+   "program_key": "minor-selector-computing",
+   "provenance_id": 129,
+   "title": "SYNTHETIC Computing BS",
+   "total_units_x100": null,
+   "university_id": 3
+  },
+  "minor": null,
+  "minor_support": null,
+  "notes": [],
+  "plan": {
+   "catalog_edition_id": 4,
+   "major_program_edition_id": 7,
+   "minor_program_edition_id": null
+  },
+  "unresolved": []
+ },
+ "courses": [
+  {
+   "color": "green",
+   "completion": {
+    "basis": "self_reported",
+    "course_id": 34,
+    "is_planner_claim": true,
+    "label": "Self-reported: not verified against an official transcript",
+    "records": [
+     {
+      "equivalence": null,
+      "grade": "A",
+      "is_self_reported_attempt": true,
+      "is_verified_completion": false,
+      "kind": "course_attempt",
+      "origin": "onboarding",
+      "record_id": 14,
+      "term": null,
+      "verification": "self_reported"
+     }
+    ],
+    "reversible": true
+   },
+   "course_id": 34,
+   "label": "Completed: counts toward your plan",
+   "mark_completed": {
+    "action": "mark_completed",
+    "code": "already_completed",
+    "message": "SYNC 10 is already recorded as completed.",
+    "offered": false,
+    "verdict": "refused"
+   },
+   "reverse_completion": {
+    "action": "reverse_completion",
+    "code": "allowed",
+    "message": "The self-reported completion of SYNC 10 can be reversed; the preview lists any completed courses that rely on it.",
+    "offered": true,
+    "verdict": "allowed"
+   },
+   "status": "counts"
+  },
+  {
+   "color": "yellow",
+   "completion": null,
+   "course_id": 35,
+   "label": "Available to take",
+   "mark_completed": {
+    "action": "mark_completed",
+    "code": "allowed",
+    "message": "SYNC 20 will be recorded as completed, as self-reported planning data.",
+    "offered": true,
+    "verdict": "allowed"
+   },
+   "reverse_completion": {
+    "action": "reverse_completion",
+    "code": "not_completed",
+    "message": "SYNC 20 is not recorded as completed.",
+    "offered": false,
+    "verdict": "refused"
+   },
+   "status": "available"
+  },
+  {
+   "color": "red",
+   "completion": null,
+   "course_id": 36,
+   "label": "Locked: prerequisites not met",
+   "mark_completed": {
+    "action": "mark_completed",
+    "code": "course_locked",
+    "message": "SYNC 30 cannot be marked completed: it is locked until its prerequisites are met. SYNC 30 is blocked: some requisites are not met (SYNC 20).",
+    "offered": false,
+    "verdict": "refused"
+   },
+   "reverse_completion": {
+    "action": "reverse_completion",
+    "code": "not_completed",
+    "message": "SYNC 30 is not recorded as completed.",
+    "offered": false,
+    "verdict": "refused"
+   },
+   "status": "locked"
+  },
+  {
+   "color": "orange",
+   "completion": {
+    "basis": "self_reported",
+    "course_id": 47,
+    "is_planner_claim": true,
+    "label": "Self-reported: not verified against an official transcript",
+    "records": [
+     {
+      "equivalence": null,
+      "grade": "B",
+      "is_self_reported_attempt": true,
+      "is_verified_completion": false,
+      "kind": "course_attempt",
+      "origin": "onboarding",
+      "record_id": 18,
+      "term": null,
+      "verification": "self_reported"
+     }
+    ],
+    "reversible": true
+   },
+   "course_id": 47,
+   "label": "Completed: not applied to your plan",
+   "mark_completed": {
+    "action": "mark_completed",
+    "code": "already_completed",
+    "message": "SYNE 5 is already recorded as completed.",
+    "offered": false,
+    "verdict": "refused"
+   },
+   "reverse_completion": {
+    "action": "reverse_completion",
+    "code": "allowed",
+    "message": "The self-reported completion of SYNE 5 can be reversed; the preview lists any completed courses that rely on it.",
+    "offered": true,
+    "verdict": "allowed"
+   },
+   "status": "not_applicable"
+  },
+  {
+   "color": "green",
+   "completion": {
+    "basis": "self_reported",
+    "course_id": 45,
+    "is_planner_claim": true,
+    "label": "Self-reported: not verified against an official transcript",
+    "records": [
+     {
+      "equivalence": null,
+      "grade": "A",
+      "is_self_reported_attempt": true,
+      "is_verified_completion": false,
+      "kind": "course_attempt",
+      "origin": "onboarding",
+      "record_id": 17,
+      "term": null,
+      "verification": "self_reported"
+     }
+    ],
+    "reversible": true
+   },
+   "course_id": 45,
+   "label": "Completed: counts toward your plan",
+   "mark_completed": {
+    "action": "mark_completed",
+    "code": "already_completed",
+    "message": "SYNG 1 is already recorded as completed.",
+    "offered": false,
+    "verdict": "refused"
+   },
+   "reverse_completion": {
+    "action": "reverse_completion",
+    "code": "allowed",
+    "message": "The self-reported completion of SYNG 1 can be reversed; the preview lists any completed courses that rely on it.",
+    "offered": true,
+    "verdict": "allowed"
+   },
+   "status": "counts"
+  },
+  {
+   "color": "yellow",
+   "completion": null,
+   "course_id": 46,
+   "label": "Available to take",
+   "mark_completed": {
+    "action": "mark_completed",
+    "code": "allowed",
+    "message": "SYNG 2 will be recorded as completed, as self-reported planning data.",
+    "offered": true,
+    "verdict": "allowed"
+   },
+   "reverse_completion": {
+    "action": "reverse_completion",
+    "code": "not_completed",
+    "message": "SYNG 2 is not recorded as completed.",
+    "offered": false,
+    "verdict": "refused"
+   },
+   "status": "available"
+  },
+  {
+   "color": "green",
+   "completion": {
+    "basis": "verified",
+    "course_id": 39,
+    "is_planner_claim": false,
+    "label": "Verified against an official record",
+    "records": [
+     {
+      "equivalence": null,
+      "grade": "B",
+      "is_self_reported_attempt": false,
+      "is_verified_completion": true,
+      "kind": "course_attempt",
+      "origin": "onboarding",
+      "record_id": 15,
+      "term": null,
+      "verification": "verified"
+     }
+    ],
+    "reversible": false
+   },
+   "course_id": 39,
+   "label": "Completed: counts toward your plan",
+   "mark_completed": {
+    "action": "mark_completed",
+    "code": "already_completed",
+    "message": "SYNR 30 is already recorded as completed.",
+    "offered": false,
+    "verdict": "refused"
+   },
+   "reverse_completion": {
+    "action": "reverse_completion",
+    "code": "verified_record",
+    "message": "SYNR 30 is completed on a verified record.",
+    "offered": false,
+    "verdict": "refused"
+   },
+   "status": "counts"
+  },
+  {
+   "color": "orange",
+   "completion": {
+    "basis": "self_reported",
+    "course_id": 40,
+    "is_planner_claim": true,
+    "label": "Self-reported: not verified against an official transcript",
+    "records": [
+     {
+      "equivalence": null,
+      "grade": "B",
+      "is_self_reported_attempt": true,
+      "is_verified_completion": false,
+      "kind": "course_attempt",
+      "origin": "onboarding",
+      "record_id": 16,
+      "term": null,
+      "verification": "self_reported"
+     }
+    ],
+    "reversible": true
+   },
+   "course_id": 40,
+   "label": "Completed: not applied to your plan",
+   "mark_completed": {
+    "action": "mark_completed",
+    "code": "already_completed",
+    "message": "SYNR 31 is already recorded as completed.",
+    "offered": false,
+    "verdict": "refused"
+   },
+   "reverse_completion": {
+    "action": "reverse_completion",
+    "code": "allowed",
+    "message": "The self-reported completion of SYNR 31 can be reversed; the preview lists any completed courses that rely on it.",
+    "offered": true,
+    "verdict": "allowed"
+   },
+   "status": "not_applicable"
+  }
+ ],
+ "pathways": [
+  {
+   "ancestors": [],
+   "edges": [
+    "41:51",
+    "42:53",
+    "42:54"
+   ],
+   "filter": "all",
+   "members": [
+    34,
+    35,
+    36,
+    47,
+    45,
+    46,
+    39,
+    40
+   ],
+   "others": []
+  },
+  {
+   "ancestors": [],
+   "edges": [
+    "41:51",
+    "42:53",
+    "42:54"
+   ],
+   "filter": "major",
+   "members": [
+    34,
+    35,
+    36,
+    39
+   ],
+   "others": [
+    47,
+    45,
+    46,
+    40
+   ]
+  },
+  {
+   "ancestors": [],
+   "edges": [],
+   "filter": "minor",
+   "members": [],
+   "others": [
+    34,
+    35,
+    36,
+    47,
+    45,
+    46,
+    39,
+    40
+   ]
+  },
+  {
+   "ancestors": [],
+   "edges": [],
+   "filter": "shared",
+   "members": [],
+   "others": [
+    34,
+    35,
+    36,
+    47,
+    45,
+    46,
+    39,
+    40
+   ]
+  },
+  {
+   "ancestors": [],
+   "edges": [],
+   "filter": "general_education",
+   "members": [
+    45
+   ],
+   "others": [
+    34,
+    35,
+    36,
+    47,
+    46,
+    39,
+    40
+   ]
+  },
+  {
+   "ancestors": [],
+   "edges": [],
+   "filter": "graduation",
+   "members": [
+    46
+   ],
+   "others": [
+    34,
+    35,
+    36,
+    47,
+    45,
+    39,
+    40
+   ]
+  }
+ ],
+ "plan": {
+  "catalog_edition": {
+   "catalog_edition_id": 4,
+   "end_year": 2095,
+   "key": "2094-2095",
+   "label": "SYNTHETIC 2094-2095 Catalog",
+   "provenance_id": 100,
+   "publication_status": "published",
+   "published_at": "2091-01-15T12:00:00Z",
+   "start_year": 2094,
+   "university_id": 3
+  },
+  "catalog_edition_ids": [
+   4
+  ],
+  "major": {
+   "catalog_edition_id": 4,
+   "degree_designation": "BS",
+   "kind": "major",
+   "program_edition_id": 7,
+   "program_id": 6,
+   "program_key": "minor-selector-computing",
+   "provenance_id": 129,
+   "title": "SYNTHETIC Computing BS",
+   "total_units_x100": null,
+   "university_id": 3
+  },
+  "minor": null,
+  "spec": {
+   "catalog_edition_id": 4,
+   "major_program_edition_id": 7,
+   "minor_program_edition_id": null
+  },
+  "university": {
+   "key": "minor-selector-synthetic",
+   "name": "SYNTHETIC University minor-selector-synthetic (test fixture, not a real catalog)",
+   "short_name": null,
+   "university_id": 3
+  }
+ },
+ "progress": {
+  "general_education": {
+   "availability": "verified",
+   "catalog_edition_id": 4,
+   "counted_courses": [
+    45
+   ],
+   "definitive": true,
+   "message": "General education: met.",
+   "program_edition": null,
+   "reason": "requirement_met",
+   "requirements": [
+    {
+     "message": "Met (1 of 1 required parts complete).",
+     "provenance_id": 144,
+     "reason": "requirement_met",
+     "requirement_group_id": 17,
+     "requirement_set_id": 15,
+     "review_status": "verified",
+     "scope": "general_education",
+     "set_title": "SYNTHETIC general_education requirements",
+     "status": "satisfied",
+     "title": "SYNTHETIC Written communication"
+    }
+   ],
+   "scope": "general_education",
+   "shared_courses": [],
+   "status": "satisfied",
+   "tally": {
+    "not_satisfied": 0,
+    "partially_satisfied": 0,
+    "satisfied": 1,
+    "total": 1,
+    "undetermined": 0
+   },
+   "units": {
+    "certain_x100": 300,
+    "possible_x100": 0,
+    "required_x100": null
+   }
+  },
+  "graduation": {
+   "availability": "verified",
+   "catalog_edition_id": 4,
+   "counted_courses": [],
+   "definitive": true,
+   "message": "The graduation requirements: not met.",
+   "program_edition": null,
+   "reason": "not_met",
+   "requirements": [
+    {
+     "message": "Not met (0 of 1 required parts complete).",
+     "provenance_id": 146,
+     "reason": "not_met",
+     "requirement_group_id": 18,
+     "requirement_set_id": 16,
+     "review_status": "verified",
+     "scope": "graduation",
+     "set_title": "SYNTHETIC graduation requirements",
+     "status": "not_satisfied",
+     "title": "SYNTHETIC Graduation writing"
+    }
+   ],
+   "scope": "graduation",
+   "shared_courses": [],
+   "status": "not_satisfied",
+   "tally": {
+    "not_satisfied": 1,
+    "partially_satisfied": 0,
+    "satisfied": 0,
+    "total": 1,
+    "undetermined": 0
+   },
+   "units": {
+    "certain_x100": 0,
+    "possible_x100": 0,
+    "required_x100": null
+   }
+  },
+  "major": {
+   "availability": "verified",
+   "catalog_edition_id": 4,
+   "counted_courses": [
+    34,
+    39
+   ],
+   "definitive": true,
+   "message": "SYNTHETIC Computing BS (the major): partly met.",
+   "program_edition": {
+    "catalog_edition_id": 4,
+    "degree_designation": "BS",
+    "kind": "major",
+    "program_edition_id": 7,
+    "program_id": 6,
+    "program_key": "minor-selector-computing",
+    "provenance_id": 129,
+    "title": "SYNTHETIC Computing BS",
+    "total_units_x100": null,
+    "university_id": 3
+   },
+   "reason": "partially_met",
+   "requirements": [
+    {
+     "message": "Partly met (2 of 4 required parts complete).",
+     "provenance_id": 135,
+     "reason": "partially_met",
+     "requirement_group_id": 12,
+     "requirement_set_id": 11,
+     "review_status": "verified",
+     "scope": "major",
+     "set_title": "SYNTHETIC major requirements",
+     "status": "partially_satisfied",
+     "title": "SYNTHETIC Computing core"
+    }
+   ],
+   "scope": "major",
+   "shared_courses": [],
+   "status": "partially_satisfied",
+   "tally": {
+    "not_satisfied": 0,
+    "partially_satisfied": 1,
+    "satisfied": 0,
+    "total": 1,
+    "undetermined": 0
+   },
+   "units": {
+    "certain_x100": 600,
+    "possible_x100": 0,
+    "required_x100": null
+   }
+  },
+  "minor": null,
+  "overall": {
+   "courses_counting": 3,
+   "courses_not_counting": 2,
+   "courses_undetermined": 0,
+   "distinct_units": {
+    "certain_x100": 900,
+    "possible_x100": 0,
+    "required_x100": null
+   },
+   "double_counted_units_x100": 0,
+   "message": "The degree plan: partly met.",
+   "reason": "partially_met",
+   "requirement_uses": 3,
+   "rules_complete": true,
+   "shared_courses": [],
+   "status": "partially_satisfied"
+  },
+  "plan": {
+   "catalog_edition_id": 4,
+   "major_program_edition_id": 7,
+   "minor_program_edition_id": null
+  },
+  "progress_version": 9,
+  "shared": []
+ },
+ "progress_version": 9,
+ "roadmap": {
+  "diagnostics": [],
+  "edges": [
+   {
+    "alternative": false,
+    "groups": [
+     {
+      "kind": "all_of",
+      "node_id": 50,
+      "size": 1
+     }
+    ],
+    "in_cycle": false,
+    "key": "41:51",
+    "min_grade": "C-",
+    "node_id": 51,
+    "outcome": "satisfied",
+    "provenance_id": 122,
+    "requisite_rule_id": 41,
+    "rule_course_version_id": 38,
+    "rule_review_status": "verified",
+    "same_term_allowed": false,
+    "source": 34,
+    "source_code": "SYNC 10",
+    "target": 35,
+    "target_code": "SYNC 20",
+    "timing": "prior"
+   },
+   {
+    "alternative": false,
+    "groups": [
+     {
+      "kind": "all_of",
+      "node_id": 52,
+      "size": 2
+     }
+    ],
+    "in_cycle": false,
+    "key": "42:53",
+    "min_grade": null,
+    "node_id": 53,
+    "outcome": "unsatisfied",
+    "provenance_id": 123,
+    "requisite_rule_id": 42,
+    "rule_course_version_id": 39,
+    "rule_review_status": "verified",
+    "same_term_allowed": false,
+    "source": 35,
+    "source_code": "SYNC 20",
+    "target": 36,
+    "target_code": "SYNC 30",
+    "timing": "prior"
+   },
+   {
+    "alternative": false,
+    "groups": [
+     {
+      "kind": "all_of",
+      "node_id": 52,
+      "size": 2
+     }
+    ],
+    "in_cycle": false,
+    "key": "42:54",
+    "min_grade": null,
+    "node_id": 54,
+    "outcome": "satisfied",
+    "provenance_id": 123,
+    "requisite_rule_id": 42,
+    "rule_course_version_id": 39,
+    "rule_review_status": "verified",
+    "same_term_allowed": false,
+    "source": 39,
+    "source_code": "SYNR 30",
+    "target": 36,
+    "target_code": "SYNC 30",
+    "timing": "prior"
+   }
+  ],
+  "is_acyclic": true,
+  "nodes": [
+   {
+    "applicability": "counts",
+    "catalog_edition_id": 4,
+    "color": "green",
+    "completed": true,
+    "course_code": "SYNC 10",
+    "course_id": 34,
+    "course_version_id": 37,
+    "eligibility": "eligible",
+    "eligibility_result": {
+     "bases": [],
+     "catalog_edition_id": 4,
+     "co_enrollment": [],
+     "co_enrollment_versions": [],
+     "course_code": "SYNC 10",
+     "course_id": 34,
+     "course_version_id": 37,
+     "diagnostics": [],
+     "evidence_used": [],
+     "message": "SYNC 10 has no prerequisites or corequisites in its published rule.",
+     "missing": [],
+     "notes": [],
+     "policy": "self_reported_and_verified",
+     "provenance_id": 115,
+     "reason": "no_requisites",
+     "relies_on_self_reported": false,
+     "requisite_rule_id": 34,
+     "rule_review_status": "verified",
+     "rule_source_text": null,
+     "rule_structure": "none",
+     "status": "eligible",
+     "tree": null
+    },
+    "in_progress": false,
+    "label": "Completed: counts toward your plan",
+    "links": [
+     {
+      "alternative": false,
+      "excluded": false,
+      "listed": true,
+      "needed": true,
+      "provenance_id": 135,
+      "requirement_group_id": 12,
+      "requirement_option_id": 37,
+      "requirement_set_id": 11,
+      "requirement_status": "partially_satisfied",
+      "review_status": "verified",
+      "rule_kind": "all_of",
+      "scope": "major",
+      "title": "SYNTHETIC Computing core",
+      "use": "primary"
+     }
+    ],
+    "max_units_x100": 300,
+    "message": "SYNC 10 (self-reported) counts toward 'SYNTHETIC Computing core' in the major.",
+    "min_units_x100": 300,
+    "outstanding": false,
+    "pathways": [
+     "major"
+    ],
+    "provenance_id": 101,
+    "reason_code": "applied_to_requirement",
+    "requisite_rule_id": 34,
+    "self_reported": true,
+    "shared": false,
+    "status": "counts",
+    "supports": [],
+    "title": "SYNTHETIC Programming I"
+   },
+   {
+    "applicability": null,
+    "catalog_edition_id": 4,
+    "color": "yellow",
+    "completed": false,
+    "course_code": "SYNC 20",
+    "course_id": 35,
+    "course_version_id": 38,
+    "eligibility": "eligible",
+    "eligibility_result": {
+     "bases": [
+      "institutional_completion"
+     ],
+     "catalog_edition_id": 4,
+     "co_enrollment": [],
+     "co_enrollment_versions": [],
+     "course_code": "SYNC 20",
+     "course_id": 35,
+     "course_version_id": 38,
+     "diagnostics": [],
+     "evidence_used": [
+      {
+       "basis": "institutional_completion",
+       "course_id": 34,
+       "effect": "satisfies",
+       "grade": "A",
+       "is_self_reported": true,
+       "kind": "course_attempt",
+       "message": "SYNC 10 attempt (completed, grade A, self-reported, entered via onboarding): met by a completed course.",
+       "origin": "onboarding",
+       "reason": "completed",
+       "record_id": 14,
+       "term": null,
+       "verification": "self_reported"
+      }
+     ],
+     "message": "SYNC 20 can be taken: its requisites are met (based on self-reported records).",
+     "missing": [],
+     "notes": [],
+     "policy": "self_reported_and_verified",
+     "provenance_id": 122,
+     "reason": "requisites_met",
+     "relies_on_self_reported": true,
+     "requisite_rule_id": 41,
+     "rule_review_status": "verified",
+     "rule_source_text": null,
+     "rule_structure": "expression",
+     "status": "eligible",
+     "tree": {
+      "children": [
+       {
+        "children": [],
+        "condition_code": null,
+        "condition_text": null,
+        "course_code": "SYNC 10",
+        "course_id": 34,
+        "course_version_id": 37,
+        "evidence": [
+         {
+          "basis": "institutional_completion",
+          "course_id": 34,
+          "effect": "satisfies",
+          "grade": "A",
+          "is_self_reported": true,
+          "kind": "course_attempt",
+          "message": "SYNC 10 attempt (completed, grade A, self-reported, entered via onboarding): met by a completed course.",
+          "origin": "onboarding",
+          "reason": "completed",
+          "record_id": 14,
+          "term": null,
+          "verification": "self_reported"
+         }
+        ],
+        "kind": "course",
+        "message": "SYNC 10 with a grade of C- or better, completed beforehand: met by a completed course (self-reported).",
+        "min_grade": "C-",
+        "node_id": 51,
+        "outcome": "satisfied",
+        "reason": "completed",
+        "timing": "prior"
+       }
+      ],
+      "condition_code": null,
+      "condition_text": null,
+      "course_code": null,
+      "course_id": null,
+      "course_version_id": null,
+      "evidence": [],
+      "kind": "all_of",
+      "message": "All of 1 requirements: all of these are met.",
+      "min_grade": null,
+      "node_id": 50,
+      "outcome": "satisfied",
+      "reason": "all_met",
+      "timing": null
+     }
+    },
+    "in_progress": false,
+    "label": "Available to take",
+    "links": [
+     {
+      "alternative": false,
+      "excluded": false,
+      "listed": true,
+      "needed": true,
+      "provenance_id": 135,
+      "requirement_group_id": 12,
+      "requirement_option_id": 38,
+      "requirement_set_id": 11,
+      "requirement_status": "partially_satisfied",
+      "review_status": "verified",
+      "rule_kind": "all_of",
+      "scope": "major",
+      "title": "SYNTHETIC Computing core",
+      "use": null
+     }
+    ],
+    "max_units_x100": 300,
+    "message": "SYNC 20 can be taken: its requisites are met (based on self-reported records).",
+    "min_units_x100": 300,
+    "outstanding": true,
+    "pathways": [
+     "major"
+    ],
+    "provenance_id": 102,
+    "reason_code": "requisites_met",
+    "requisite_rule_id": 41,
+    "self_reported": true,
+    "shared": false,
+    "status": "available",
+    "supports": [],
+    "title": "SYNTHETIC Programming II"
+   },
+   {
+    "applicability": null,
+    "catalog_edition_id": 4,
+    "color": "red",
+    "completed": false,
+    "course_code": "SYNC 30",
+    "course_id": 36,
+    "course_version_id": 39,
+    "eligibility": "blocked",
+    "eligibility_result": {
+     "bases": [
+      "institutional_completion"
+     ],
+     "catalog_edition_id": 4,
+     "co_enrollment": [],
+     "co_enrollment_versions": [],
+     "course_code": "SYNC 30",
+     "course_id": 36,
+     "course_version_id": 39,
+     "diagnostics": [],
+     "evidence_used": [
+      {
+       "basis": "institutional_completion",
+       "course_id": 39,
+       "effect": "satisfies",
+       "grade": "B",
+       "is_self_reported": false,
+       "kind": "course_attempt",
+       "message": "SYNR 30 attempt (completed, grade B, verified, entered via onboarding): met by a completed course.",
+       "origin": "onboarding",
+       "reason": "completed",
+       "record_id": 15,
+       "term": null,
+       "verification": "verified"
+      }
+     ],
+     "message": "SYNC 30 is blocked: some requisites are not met (SYNC 20).",
+     "missing": [
+      {
+       "children": [],
+       "condition_code": null,
+       "condition_text": null,
+       "course_code": "SYNC 20",
+       "course_id": 35,
+       "course_version_id": 38,
+       "evidence": [],
+       "kind": "course",
+       "message": "SYNC 20, completed beforehand: not completed.",
+       "min_grade": null,
+       "node_id": 53,
+       "outcome": "unsatisfied",
+       "reason": "not_completed",
+       "timing": "prior"
+      }
+     ],
+     "notes": [],
+     "policy": "self_reported_and_verified",
+     "provenance_id": 123,
+     "reason": "requisites_not_met",
+     "relies_on_self_reported": false,
+     "requisite_rule_id": 42,
+     "rule_review_status": "verified",
+     "rule_source_text": null,
+     "rule_structure": "expression",
+     "status": "blocked",
+     "tree": {
+      "children": [
+       {
+        "children": [],
+        "condition_code": null,
+        "condition_text": null,
+        "course_code": "SYNC 20",
+        "course_id": 35,
+        "course_version_id": 38,
+        "evidence": [],
+        "kind": "course",
+        "message": "SYNC 20, completed beforehand: not completed.",
+        "min_grade": null,
+        "node_id": 53,
+        "outcome": "unsatisfied",
+        "reason": "not_completed",
+        "timing": "prior"
+       },
+       {
+        "children": [],
+        "condition_code": null,
+        "condition_text": null,
+        "course_code": "SYNR 30",
+        "course_id": 39,
+        "course_version_id": 42,
+        "evidence": [
+         {
+          "basis": "institutional_completion",
+          "course_id": 39,
+          "effect": "satisfies",
+          "grade": "B",
+          "is_self_reported": false,
+          "kind": "course_attempt",
+          "message": "SYNR 30 attempt (completed, grade B, verified, entered via onboarding): met by a completed course.",
+          "origin": "onboarding",
+          "reason": "completed",
+          "record_id": 15,
+          "term": null,
+          "verification": "verified"
+         }
+        ],
+        "kind": "course",
+        "message": "SYNR 30, completed beforehand: met by a completed course (verified).",
+        "min_grade": null,
+        "node_id": 54,
+        "outcome": "satisfied",
+        "reason": "completed",
+        "timing": "prior"
+       }
+      ],
+      "condition_code": null,
+      "condition_text": null,
+      "course_code": null,
+      "course_id": null,
+      "course_version_id": null,
+      "evidence": [],
+      "kind": "all_of",
+      "message": "All of 2 requirements: not all of these are met.",
+      "min_grade": null,
+      "node_id": 52,
+      "outcome": "unsatisfied",
+      "reason": "not_met",
+      "timing": null
+     }
+    },
+    "in_progress": false,
+    "label": "Locked: prerequisites not met",
+    "links": [
+     {
+      "alternative": false,
+      "excluded": false,
+      "listed": true,
+      "needed": true,
+      "provenance_id": 135,
+      "requirement_group_id": 12,
+      "requirement_option_id": 39,
+      "requirement_set_id": 11,
+      "requirement_status": "partially_satisfied",
+      "review_status": "verified",
+      "rule_kind": "all_of",
+      "scope": "major",
+      "title": "SYNTHETIC Computing core",
+      "use": null
+     }
+    ],
+    "max_units_x100": 300,
+    "message": "SYNC 30 is blocked: some requisites are not met (SYNC 20).",
+    "min_units_x100": 300,
+    "outstanding": true,
+    "pathways": [
+     "major"
+    ],
+    "provenance_id": 103,
+    "reason_code": "requisites_not_met",
+    "requisite_rule_id": 42,
+    "self_reported": false,
+    "shared": false,
+    "status": "locked",
+    "supports": [],
+    "title": "SYNTHETIC Data Structures"
+   },
+   {
+    "applicability": "does_not_count",
+    "catalog_edition_id": 4,
+    "color": "orange",
+    "completed": true,
+    "course_code": "SYNE 5",
+    "course_id": 47,
+    "course_version_id": null,
+    "eligibility": null,
+    "eligibility_result": null,
+    "in_progress": false,
+    "label": "Completed: not applied to your plan",
+    "links": [],
+    "max_units_x100": 300,
+    "message": "SYNE 5 (self-reported) does not count toward the selected plan: no requirement of the selected plan lists it, and every rule of the plan has been checked.",
+    "min_units_x100": 300,
+    "outstanding": false,
+    "pathways": [],
+    "provenance_id": 114,
+    "reason_code": "no_matching_requirement",
+    "requisite_rule_id": null,
+    "self_reported": true,
+    "shared": false,
+    "status": "not_applicable",
+    "supports": [],
+    "title": "SYNTHETIC Elective Outside the Plan"
+   },
+   {
+    "applicability": "counts",
+    "catalog_edition_id": 4,
+    "color": "green",
+    "completed": true,
+    "course_code": "SYNG 1",
+    "course_id": 45,
+    "course_version_id": 48,
+    "eligibility": "eligible",
+    "eligibility_result": {
+     "bases": [],
+     "catalog_edition_id": 4,
+     "co_enrollment": [],
+     "co_enrollment_versions": [],
+     "course_code": "SYNG 1",
+     "course_id": 45,
+     "course_version_id": 48,
+     "diagnostics": [],
+     "evidence_used": [],
+     "message": "SYNG 1 has no prerequisites or corequisites in its published rule.",
+     "missing": [],
+     "notes": [],
+     "policy": "self_reported_and_verified",
+     "provenance_id": 119,
+     "reason": "no_requisites",
+     "relies_on_self_reported": false,
+     "requisite_rule_id": 38,
+     "rule_review_status": "verified",
+     "rule_source_text": null,
+     "rule_structure": "none",
+     "status": "eligible",
+     "tree": null
+    },
+    "in_progress": false,
+    "label": "Completed: counts toward your plan",
+    "links": [
+     {
+      "alternative": false,
+      "excluded": false,
+      "listed": true,
+      "needed": true,
+      "provenance_id": 144,
+      "requirement_group_id": 17,
+      "requirement_option_id": 50,
+      "requirement_set_id": 15,
+      "requirement_status": "satisfied",
+      "review_status": "verified",
+      "rule_kind": "all_of",
+      "scope": "general_education",
+      "title": "SYNTHETIC Written communication",
+      "use": "primary"
+     }
+    ],
+    "max_units_x100": 300,
+    "message": "SYNG 1 (self-reported) counts toward 'SYNTHETIC Written communication' in general education.",
+    "min_units_x100": 300,
+    "outstanding": false,
+    "pathways": [
+     "general_education"
+    ],
+    "provenance_id": 112,
+    "reason_code": "applied_to_requirement",
+    "requisite_rule_id": 38,
+    "self_reported": true,
+    "shared": false,
+    "status": "counts",
+    "supports": [],
+    "title": "SYNTHETIC Written Communication"
+   },
+   {
+    "applicability": null,
+    "catalog_edition_id": 4,
+    "color": "yellow",
+    "completed": false,
+    "course_code": "SYNG 2",
+    "course_id": 46,
+    "course_version_id": 49,
+    "eligibility": "eligible",
+    "eligibility_result": {
+     "bases": [],
+     "catalog_edition_id": 4,
+     "co_enrollment": [],
+     "co_enrollment_versions": [],
+     "course_code": "SYNG 2",
+     "course_id": 46,
+     "course_version_id": 49,
+     "diagnostics": [],
+     "evidence_used": [],
+     "message": "SYNG 2 has no prerequisites or corequisites in its published rule.",
+     "missing": [],
+     "notes": [],
+     "policy": "self_reported_and_verified",
+     "provenance_id": 120,
+     "reason": "no_requisites",
+     "relies_on_self_reported": false,
+     "requisite_rule_id": 39,
+     "rule_review_status": "verified",
+     "rule_source_text": null,
+     "rule_structure": "none",
+     "status": "eligible",
+     "tree": null
+    },
+    "in_progress": false,
+    "label": "Available to take",
+    "links": [
+     {
+      "alternative": false,
+      "excluded": false,
+      "listed": true,
+      "needed": true,
+      "provenance_id": 146,
+      "requirement_group_id": 18,
+      "requirement_option_id": 51,
+      "requirement_set_id": 16,
+      "requirement_status": "not_satisfied",
+      "review_status": "verified",
+      "rule_kind": "all_of",
+      "scope": "graduation",
+      "title": "SYNTHETIC Graduation writing",
+      "use": null
+     }
+    ],
+    "max_units_x100": 300,
+    "message": "SYNG 2 has no prerequisites or corequisites in its published rule.",
+    "min_units_x100": 300,
+    "outstanding": true,
+    "pathways": [
+     "graduation"
+    ],
+    "provenance_id": 113,
+    "reason_code": "no_requisites",
+    "requisite_rule_id": 39,
+    "self_reported": false,
+    "shared": false,
+    "status": "available",
+    "supports": [],
+    "title": "SYNTHETIC Graduation Writing"
+   },
+   {
+    "applicability": "counts",
+    "catalog_edition_id": 4,
+    "color": "green",
+    "completed": true,
+    "course_code": "SYNR 30",
+    "course_id": 39,
+    "course_version_id": 42,
+    "eligibility": "eligible",
+    "eligibility_result": {
+     "bases": [],
+     "catalog_edition_id": 4,
+     "co_enrollment": [],
+     "co_enrollment_versions": [],
+     "course_code": "SYNR 30",
+     "course_id": 39,
+     "course_version_id": 42,
+     "diagnostics": [],
+     "evidence_used": [],
+     "message": "SYNR 30 has no prerequisites or corequisites in its published rule.",
+     "missing": [],
+     "notes": [],
+     "policy": "self_reported_and_verified",
+     "provenance_id": 117,
+     "reason": "no_requisites",
+     "relies_on_self_reported": false,
+     "requisite_rule_id": 36,
+     "rule_review_status": "verified",
+     "rule_source_text": null,
+     "rule_structure": "none",
+     "status": "eligible",
+     "tree": null
+    },
+    "in_progress": false,
+    "label": "Completed: counts toward your plan",
+    "links": [
+     {
+      "alternative": false,
+      "excluded": false,
+      "listed": true,
+      "needed": true,
+      "provenance_id": 135,
+      "requirement_group_id": 12,
+      "requirement_option_id": 40,
+      "requirement_set_id": 11,
+      "requirement_status": "partially_satisfied",
+      "review_status": "verified",
+      "rule_kind": "all_of",
+      "scope": "major",
+      "title": "SYNTHETIC Computing core",
+      "use": "primary"
+     }
+    ],
+    "max_units_x100": 300,
+    "message": "SYNR 30 counts toward 'SYNTHETIC Computing core' in the major.",
+    "min_units_x100": 300,
+    "outstanding": false,
+    "pathways": [
+     "major"
+    ],
+    "provenance_id": 106,
+    "reason_code": "applied_to_requirement",
+    "requisite_rule_id": 36,
+    "self_reported": false,
+    "shared": false,
+    "status": "counts",
+    "supports": [],
+    "title": "SYNTHETIC Calculus I"
+   },
+   {
+    "applicability": "does_not_count",
+    "catalog_edition_id": 4,
+    "color": "orange",
+    "completed": true,
+    "course_code": "SYNR 31",
+    "course_id": 40,
+    "course_version_id": null,
+    "eligibility": null,
+    "eligibility_result": null,
+    "in_progress": false,
+    "label": "Completed: not applied to your plan",
+    "links": [],
+    "max_units_x100": 300,
+    "message": "SYNR 31 (self-reported) does not count toward the selected plan: no requirement of the selected plan lists it, and every rule of the plan has been checked.",
+    "min_units_x100": 300,
+    "outstanding": false,
+    "pathways": [],
+    "provenance_id": 107,
+    "reason_code": "no_matching_requirement",
+    "requisite_rule_id": null,
+    "self_reported": true,
+    "shared": false,
+    "status": "not_applicable",
+    "supports": [],
+    "title": "SYNTHETIC Calculus II"
+   }
+  ],
+  "plan": {
+   "catalog_edition_id": 4,
+   "major_program_edition_id": 7,
+   "minor_program_edition_id": null
+  },
+  "progress_version": 9,
+  "student_id": 7,
+  "university_id": 3
+ },
+ "student_id": 7
+}

@@ -1,0 +1,39 @@
+{
+ "explanation": null,
+ "interpretation": {
+  "model": "unavailable",
+  "note": "Read by the fixed phrase rules because the local model is not reachable; check that it is what you meant.",
+  "reader": "rules",
+  "rejected_because": ""
+ },
+ "kind": "proposal",
+ "message": "I have Python experience",
+ "proposal": {
+  "action": null,
+  "candidates": [],
+  "committed": false,
+  "course": null,
+  "effects": [
+   "No course status changes: experience is not academic credit.",
+   "To start further along, tell me your planned starting course (for example 'I am starting at CSC 20'), or record a documented placement."
+  ],
+  "facts": [],
+  "intent": {
+   "course_code": null,
+   "course_title": null,
+   "courses": [],
+   "experience": "Python",
+   "interpreted_by": "rules",
+   "kind": "record_experience",
+   "minor": null
+  },
+  "items": [],
+  "message": "Experience never completes a course, satisfies a prerequisite, or counts toward a degree, so chat does not record it. If you want it kept with your history as context, add it under 'Edit starting point & history'.",
+  "open_questions": [],
+  "program": null,
+  "progress_version": null,
+  "requires_confirmation": true,
+  "status": "form_required",
+  "summary": "\u201cPython\u201d experience without academic credit."
+ }
+}

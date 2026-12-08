@@ -1,0 +1,106 @@
+{
+ "explanation": null,
+ "interpretation": {
+  "model": "used",
+  "note": null,
+  "reader": "model",
+  "rejected_because": ""
+ },
+ "kind": "proposal",
+ "message": "Add a math minor",
+ "proposal": {
+  "action": {
+   "change": {
+    "kind": "add_minor",
+    "program_edition_id": 9
+   },
+   "courses": [],
+   "kind": "plan_change",
+   "operation": null
+  },
+  "candidates": [],
+  "committed": false,
+  "course": null,
+  "effects": [
+   "Adds it to your plan; the SYNTHETIC Mathematics minor (SYNTHETIC 2094-2095 Catalog) becomes your minor and your coursework stays exactly as it is.",
+   "2 minor requirements are added; 1 are not yet met.",
+   "Course colors are recalculated across major, minor, general education, and electives; earned units are counted once.",
+   "The minor can be changed or removed again later.",
+   "Nothing changes until you confirm."
+  ],
+  "facts": [
+   {
+    "citations": [
+     {
+      "excerpt": "SYNTHETIC statement",
+      "source_citation_id": 131,
+      "stated_catalog_edition": "SYNTHETIC 2091-2092",
+      "url": "https://synthetic-catalog.invalid/minor-selector-synthetic/catalog"
+     }
+    ],
+    "course_codes": [],
+    "key": "F1",
+    "kind": "minor",
+    "text": "The SYNTHETIC Mathematics minor (SYNTHETIC 2094-2095 Catalog) is published and verified."
+   },
+   {
+    "citations": [
+     {
+      "excerpt": "SYNTHETIC statement",
+      "source_citation_id": 140,
+      "stated_catalog_edition": "SYNTHETIC 2091-2092",
+      "url": "https://synthetic-catalog.invalid/minor-selector-synthetic/catalog"
+     }
+    ],
+    "course_codes": [],
+    "key": "F2",
+    "kind": "requirement",
+    "text": "The SYNTHETIC Mathematics minor adds 2 top-level requirements; 1 of them are not yet met by your completed courses: SYNTHETIC Mathematics elective (choose 1)."
+   },
+   {
+    "citations": [],
+    "course_codes": [],
+    "key": "F3",
+    "kind": "plan_change",
+    "text": "Each course's units count once toward your degree total, even when it counts toward both the major and the minor; a course counts toward both only where a verified university policy allows it."
+   },
+   {
+    "citations": [],
+    "course_codes": [],
+    "key": "F4",
+    "kind": "plan_change",
+    "text": "Your recorded coursework, transfer and exam credit, placement, starting courses, and experience stay exactly as they are; only what they count toward is recalculated."
+   },
+   {
+    "citations": [],
+    "course_codes": [
+     "SYNR 30"
+    ],
+    "key": "F5",
+    "kind": "minor",
+    "text": "Completed courses that would count in both the major and the minor under a verified sharing policy: SYNR 30. Their units are counted once."
+   }
+  ],
+  "intent": {
+   "course_code": null,
+   "course_title": null,
+   "courses": [],
+   "experience": null,
+   "interpreted_by": "model",
+   "kind": "add_minor",
+   "minor": "math"
+  },
+  "items": [],
+  "message": "The SYNTHETIC Mathematics minor can be added: its published rules are verified and the combination with your major is allowed.",
+  "open_questions": [],
+  "program": {
+   "kind": "minor",
+   "program_edition_id": 9,
+   "title": "SYNTHETIC Mathematics minor"
+  },
+  "progress_version": 11,
+  "requires_confirmation": true,
+  "status": "ready",
+  "summary": "Add the SYNTHETIC Mathematics minor to your plan."
+ }
+}

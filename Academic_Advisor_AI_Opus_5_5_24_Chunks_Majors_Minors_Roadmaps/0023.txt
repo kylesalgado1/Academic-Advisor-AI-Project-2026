@@ -1,0 +1,43 @@
+ACADEMIC ADVISOR AI — CLAUDE OPUS 5.5 EXECUTION CHUNK 0023
+CHAT-DRIVEN COURSE ACTIONS AND SYNCHRONIZED NODE UPDATES
+
+ROLE AND SCOPE
+You are a senior engineer continuing work in the existing Academic Advisor AI repository. Inspect the code, implement only this chunk, preserve previous behavior and contracts. Provide production-ready typed code with no TODOs, empty placeholders, cloud LLM calls, or parallel academic-rule engines. Run relevant unittest/backend tests and frontend tests, report actual results, and stop after this chunk.
+
+PERSISTENT PROJECT CONSTRAINTS (APPLY TO EVERY CHUNK)
+- The student chooses Sacramento State and a catalog year, then Computer Science BS or Health Science BS. The degree roadmap supports rectangle cards (default) and circular nodes (alternative), with identical data and completion state; nodes are fixed and the graph can pan/zoom.
+- Prior to the first personalized roadmap, provide accessible onboarding to collect academic starting level and history. Examples of selectable starting points include CSC 10, CSC 15, CSC 20 and MATH 12, MATH 29, MATH 30, MATH 31, but present only courses verified against the selected catalog, and do not assume every listed course is a prerequisite, offered, or grants program credit.
+- Distinguish (a) reported/completed institutional credit, (b) verified transfer/AP/equivalency credit, (c) documented placement or waiver/permission, (d) planned starting course, and (e) experience without academic credit. A starting level is NEVER automatically a completed course. Unverified self-reports must stay labeled as self-reports.
+- Student progress is independent of major and preserved across program switches. Determine program applicability from official catalog rules, including GE/electives, before showing completed courses as orange. Do not infer that outside-major courses never count.
+- Four statuses: GREEN = marked complete and counts toward the selected degree; ORANGE = marked complete but no applicable requirement confirmed; YELLOW = not marked complete and confirmed eligible; RED = not marked complete and blocked by unmet prerequisites. When academic eligibility is unknown due to missing/unverified rules, show an explicit unknown/needs-review state rather than falsely yellow. Color alone never communicates status.
+- Yellow-to-green via clicking/tapping a node or via a chat-proposed action with explicit user confirmation. Red cannot be completed by ordinary clicks/chat. Green can be reversed with safeguards; update descendants consistently. Placement or approved exceptions may satisfy eligibility without granting completed credit; verified earned credits may count toward degree requirements.
+- Node interactions and chat interactions MUST call the SAME typed backend application service and transaction-safe APIs, never separate completion engines. The AI cannot write SQL, bypass prerequisite checks, fabricate earned credit, or change requirements. The model may interpret user phrasing and suggest a course-action request; server validates identity, course IDs, duplicate/ambiguous matches, permission, action, confirmation, and audit state before mutating anything.
+- Ollama is local optional infrastructure for RAG answers and interpreting chat requests. Defaults: OLLAMA_BASE_URL=http://127.0.0.1:11434, OLLAMA_CHAT_MODEL=qwen3:8b, OLLAMA_EMBED_MODEL=embeddinggemma. Deterministic roadmap and forms must run without Ollama. Never call hosted LLMs or introduce agent frameworks.
+- Test in isolation with fixtures clearly marked synthetic; production catalog rules must be from versioned official sources or explicitly pending review. Do not fabricate academic catalog facts.
+
+TASK FOR THIS CHUNK
+Implement the interactive local-Ollama chat action flow, integrating with the existing same preview/confirmation/apply backend service used by course nodes.
+- Student can type 'I completed CSC 15 and MATH 30', 'I am starting at MATH 31', or 'I have coding experience'. Identify intent and candidate course IDs through a bounded structured-output parse from Ollama, but validate all parsed results on the server against published catalog and selected student context.
+- Treat an ambiguous course/term as a request for clarification. For multiple courses, provide a precise itemized preview with eligibility and implications, requiring explicit affirmative confirmation before any writes. Allow cancel and rejection; no auto-commit on a model statement.
+- Model output is never executable code, SQL, trusted grades, official credit, or permissions. Chat cannot override red locks, unverifiable credits or academic policies. Placement, transfer, course completion, and experience must remain distinct.
+- Confirmation invokes the same existing service as touching a yellow node; optimistic concurrency/idempotency protections must apply across chat and UI. Display a clear result only after confirmed backend success and show errors without claiming changes occurred.
+- Update the roadmap cache/state in both rectangle and circle views on successful server response; switching view or major cannot lose changes.
+- If Ollama is missing/offline, keep manual course updates and onboarding usable. Provide a rule-based direct course-code entry fallback for explicit simple completion statements only if it enforces the identical preview/confirmation validations; otherwise clearly state chat is unavailable.
+- Tests: valid one/multiple courses, ambiguous names, duplicates, malicious model output, hallucinated course, locked course, placement-vs-credit, user cancellation, stale preview, confirmation replay, model timeout, backend refusal, major switching, and display synchronization.
+
+ACCEPTANCE CRITERIA
+- Code runs using real existing service boundaries and correct explicit data contracts.
+- Relevant normal, invalid, empty, edge and failure-path tests pass.
+- Source provenance and self-reported-vs-verified semantics remain intact.
+- All edits are scoped to this chunk; report changed files and executed commands.
+
+MINOR-SPECIFIC REQUIREMENTS FOR THIS CHUNK
+- Chat action types include optional minor add/change/remove with separate preview and confirmation, using the SAME backend use case as the visual minor selector; preserve safeguards for course completion actions.
+
+
+OPTIONAL MINOR REQUIREMENTS (APPLY THROUGHOUT)
+- The selected degree plan is one major and an optional minor (default None), both tied to effective Sacramento State catalog rules. Mathematics minor is the initial example, never assume its specific course requirements without verified official evidence.
+- Both views must display the same combined prerequisite graph; represent a shared course once with links to multiple requirement groups. A filter/highlight can distinguish major, minor and shared pathways without changing data.
+- All student coursework stays independent of programs. Adding/removing a minor must recalculate green/orange applicability across major + minor + GE + general electives, while yellow/red remain based on eligibility. Do not double-count the same earned units.
+- University-specific double-use and restrictions must be explicitly verified; absent policies mean needs review, not guessed decisions. SQL-backed deterministic engines own the academic decision. Ollama may discuss options and propose a plan or minor change, but never write academic rules or bypass explicit student confirmation.
+- All plan changes must be reversible and transaction-safe, with persisted selections, source provenance, backend validation, accessible interactions, and tests.

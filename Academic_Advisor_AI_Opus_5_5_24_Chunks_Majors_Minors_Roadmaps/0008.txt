@@ -1,0 +1,27 @@
+ACADEMIC ADVISOR AI — CLAUDE OPUS 5.5 EXECUTION CHUNK 0008
+MINOR CATALOG INGESTION AND DEGREE RULES
+
+ROLE AND SCOPE
+Continue in the same Academic Advisor AI repository, inspect the existing code, preserve its architecture and already-completed work, and implement only this chunk. Provide fully typed, executable code and isolated tests covering normal, invalid, empty, edge and failure cases. Do not add hosted LLMs, fake catalog facts, placeholder modules, TODOs or direct model access to SQL. Run relevant tests and stop.
+
+OPTIONAL MINOR REQUIREMENTS (APPLY THROUGHOUT)
+- The selected degree plan is one major and an optional minor (default None), both tied to effective Sacramento State catalog rules. Mathematics minor is the initial example, never assume its specific course requirements without verified official evidence.
+- Both views must display the same combined prerequisite graph; represent a shared course once with links to multiple requirement groups. A filter/highlight can distinguish major, minor and shared pathways without changing data.
+- All student coursework stays independent of programs. Adding/removing a minor must recalculate green/orange applicability across major + minor + GE + general electives, while yellow/red remain based on eligibility. Do not double-count the same earned units.
+- University-specific double-use and restrictions must be explicitly verified; absent policies mean needs review, not guessed decisions. SQL-backed deterministic engines own the academic decision. Ollama may discuss options and propose a plan or minor change, but never write academic rules or bypass explicit student confirmation.
+- All plan changes must be reversible and transaction-safe, with persisted selections, source provenance, backend validation, accessible interactions, and tests.
+
+TASK FOR THIS CHUNK
+Extend the verified catalog ingestion pipeline to include an optional Mathematics minor at Sacramento State, and to accommodate other minors later.
+- Resolve the official university catalog page for Mathematics minor, and its effective catalog years, using retrieval adapters already built. If unavailable, report a pending review status; NEVER make up a curriculum, credit minimum, overlap policy, course list, or articulation rule.
+- Parse structured minor requirements, minimum grade/GPA rules, mandatory and elective groups, alternative course options, minor residency requirements, upper-division thresholds, program exclusions, and major/minor sharing rules wherever published.
+- Preserve provenance down to a requirement statement, effective term, URL, retrieval time and reviewer decision. Handle ambiguity explicitly.
+- Add a publication contract: unverified minor data must never be used as a definitive completion calculation; allow a minor to be selected with clear pending-availability guidance only when properly supported.
+- Feed validated minor catalogs into the same normalized degree-rule tables and retrieval index, not a separate hard-coded math-minor data path.
+- Tests: absent page, changes across years, ambiguous alternative courses, policy overlap ambiguity, validation rejection, successful publication, repeat import idempotency and partial publication rollback.
+
+ACCEPTANCE
+- Use the existing services, repositories, schema and contracts; extend only where necessary.
+- Keep catalog verification and provenance explicit; no fabricated school policies.
+- Keep deterministic roadmap and degree-audit functionality fully usable without Ollama.
+- Report edited files, test commands and actual results, then stop.

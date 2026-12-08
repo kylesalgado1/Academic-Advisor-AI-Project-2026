@@ -1,0 +1,19 @@
+{
+ "base_url": "http://127.0.0.1:11434",
+ "chat_model": {
+  "name": "qwen3:8b",
+  "pull_command": "ollama pull qwen3:8b",
+  "state": "unknown"
+ },
+ "checked_at": "2094-01-15T12:00:00Z",
+ "detail": "Ollama is not reachable at http://127.0.0.1:11434 ([Errno 111] Connection refused).",
+ "embedding_model": {
+  "name": "embeddinggemma",
+  "pull_command": "ollama pull embeddinggemma",
+  "state": "unknown"
+ },
+ "message": "AI advisor unavailable: nothing answers at http://127.0.0.1:11434 and no 'ollama' command was found on this computer's PATH, so Ollama does not appear to be installed. Install it from https://ollama.com/download, then run 'ollama pull qwen3:8b'.",
+ "ollama": "not_installed",
+ "state": "unavailable",
+ "version": null
+}

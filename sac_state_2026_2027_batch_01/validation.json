@@ -1,0 +1,100 @@
+{
+  "valid": true,
+  "errors": [],
+  "warnings": [
+    "Unresolved course identity: csus:course:MATH-11",
+    "Unresolved course identity: csus:course:CSC-121",
+    "Unresolved course identity: csus:course:ART-97",
+    "Unresolved course identity: csus:course:ART-142",
+    "Unresolved course identity: csus:course:CSC-296Z",
+    "Unresolved course identity: csus:course:MATH-9",
+    "Concurrent-enrollment cycles detected; these are not automatically errors"
+  ],
+  "row_counts": {
+    "institution": 1,
+    "campus": 1,
+    "catalog_version": 1,
+    "degree_type": 6,
+    "source_document": 18,
+    "citation": 1002,
+    "program": 233,
+    "program_version": 233,
+    "program_variant": 74,
+    "course": 719,
+    "course_version": 719,
+    "policy": 14,
+    "rule_set": 130,
+    "rule_node": 448,
+    "course_reference": 201,
+    "course_relationship": 1,
+    "ge_category": 16,
+    "ge_course_approval": 621,
+    "program_ge_rule": 11,
+    "overlap_policy": 3,
+    "extraction_issue": 22
+  },
+  "programs_complete": 0,
+  "course_status_counts": {
+    "details_partial": 120,
+    "unresolved_reference": 6,
+    "identity_only": 593
+  },
+  "prerequisite_status_counts": {
+    "not_found": 17,
+    "published": 103,
+    "not_extracted": 599
+  },
+  "unresolved_rule_sets": [
+    "csus:sacramento:2026-2027:rule:prereq-CHEM-1A",
+    "csus:sacramento:2026-2027:rule:prereq-CHEM-1E",
+    "csus:sacramento:2026-2027:rule:prereq-CHEM-4",
+    "csus:sacramento:2026-2027:rule:prereq-CSC-1",
+    "csus:sacramento:2026-2027:rule:prereq-CSC-111",
+    "csus:sacramento:2026-2027:rule:prereq-CSC-112",
+    "csus:sacramento:2026-2027:rule:prereq-CSC-113",
+    "csus:sacramento:2026-2027:rule:prereq-CSC-114",
+    "csus:sacramento:2026-2027:rule:prereq-CSC-115",
+    "csus:sacramento:2026-2027:rule:prereq-CSC-116",
+    "csus:sacramento:2026-2027:rule:prereq-CSC-122",
+    "csus:sacramento:2026-2027:rule:prereq-CSC-123",
+    "csus:sacramento:2026-2027:rule:prereq-CSC-126",
+    "csus:sacramento:2026-2027:rule:prereq-CSC-127",
+    "csus:sacramento:2026-2027:rule:prereq-CSC-142",
+    "csus:sacramento:2026-2027:rule:prereq-CSC-173",
+    "csus:sacramento:2026-2027:rule:prereq-CSC-177",
+    "csus:sacramento:2026-2027:rule:prereq-CSC-190",
+    "csus:sacramento:2026-2027:rule:prereq-CSC-192",
+    "csus:sacramento:2026-2027:rule:prereq-CSC-196A",
+    "csus:sacramento:2026-2027:rule:prereq-CSC-22",
+    "csus:sacramento:2026-2027:rule:prereq-CSC-8",
+    "csus:sacramento:2026-2027:rule:prereq-CSC-80",
+    "csus:sacramento:2026-2027:rule:prereq-CSC-8S",
+    "csus:sacramento:2026-2027:rule:prereq-PHYS-5A",
+    "csus:sacramento:2026-2027:rule:cs-curriculum",
+    "csus:sacramento:2026-2027:rule:minor-curriculum",
+    "csus:sacramento:2026-2027:rule:minor-admission",
+    "csus:sacramento:2026-2027:rule:policy-upper-ge-entry",
+    "csus:sacramento:2026-2027:rule:policy-composition",
+    "csus:sacramento:2026-2027:rule:policy-gwar",
+    "csus:sacramento:2026-2027:rule:policy-language",
+    "csus:sacramento:2026-2027:rule:policy-american-institutions",
+    "csus:sacramento:2026-2027:rule:policy-catalog-rights",
+    "csus:sacramento:2026-2027:rule:policy-graduation-application"
+  ],
+  "potential_prerequisite_cycles": [],
+  "concurrent_cycles": [
+    [
+      "csus:sacramento:2026-2027:course:MATH-29B",
+      "csus:sacramento:2026-2027:course:MATH-29M"
+    ]
+  ],
+  "cs_units": {
+    "verified": true,
+    "minimum": 78,
+    "maximum": 81,
+    "method": "Actual course-unit intervals and single-course choices, plus fixed 2-unit activity and 9-unit elective allocations; before degree-wide overlap",
+    "heading_conflict": "Heading says 78; table says 78–81"
+  },
+  "postgres_execution": "not_run; no PostgreSQL server was available in the execution environment",
+  "coverage_status": "partial; structural consistency is not completeness or eligibility certification"
+}

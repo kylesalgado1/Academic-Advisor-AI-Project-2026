@@ -1,0 +1,100 @@
+<!doctype html><html lang='en'><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Validation and coverage limits</title><style>body{font:15px/1.55 system-ui,sans-serif;color:#17332c;background:#f6f8f5;max-width:1400px;margin:40px auto;padding:0 28px}h1{font-size:32px}h2{margin-top:38px}a{color:#075c51}table{width:100%;border-collapse:collapse;background:white;font-size:13px}td,th{text-align:left;vertical-align:top;padding:11px;border-bottom:1px solid #dce3de;overflow-wrap:anywhere}th{background:#dce9e1}.table{overflow:auto}details{background:#fff;border:1px solid #dce3de;padding:16px;margin:14px 0}summary{cursor:pointer;font-weight:650}.notice{padding:18px;background:#fff0cd;border-left:5px solid #c9912c}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px}small{color:#566b64}@media print{body{margin:0;background:white}details{break-inside:avoid}.table{overflow:visible}}</style><body><h1>Validation and coverage limits</h1><p class='notice'>Structural validation: PASS. Source and coverage issues remain unresolved. PostgreSQL execution was not available; no database execution test is claimed.</p><pre>{
+  &quot;valid&quot;: true,
+  &quot;errors&quot;: [],
+  &quot;warnings&quot;: [
+    &quot;Unresolved course identity: csus:course:MATH-11&quot;,
+    &quot;Unresolved course identity: csus:course:CSC-121&quot;,
+    &quot;Unresolved course identity: csus:course:ART-97&quot;,
+    &quot;Unresolved course identity: csus:course:ART-142&quot;,
+    &quot;Unresolved course identity: csus:course:CSC-296Z&quot;,
+    &quot;Unresolved course identity: csus:course:MATH-9&quot;,
+    &quot;Concurrent-enrollment cycles detected; these are not automatically errors&quot;
+  ],
+  &quot;row_counts&quot;: {
+    &quot;institution&quot;: 1,
+    &quot;campus&quot;: 1,
+    &quot;catalog_version&quot;: 1,
+    &quot;degree_type&quot;: 6,
+    &quot;source_document&quot;: 18,
+    &quot;citation&quot;: 1002,
+    &quot;program&quot;: 233,
+    &quot;program_version&quot;: 233,
+    &quot;program_variant&quot;: 74,
+    &quot;course&quot;: 719,
+    &quot;course_version&quot;: 719,
+    &quot;policy&quot;: 14,
+    &quot;rule_set&quot;: 130,
+    &quot;rule_node&quot;: 448,
+    &quot;course_reference&quot;: 201,
+    &quot;course_relationship&quot;: 1,
+    &quot;ge_category&quot;: 16,
+    &quot;ge_course_approval&quot;: 621,
+    &quot;program_ge_rule&quot;: 11,
+    &quot;overlap_policy&quot;: 3,
+    &quot;extraction_issue&quot;: 22
+  },
+  &quot;programs_complete&quot;: 0,
+  &quot;course_status_counts&quot;: {
+    &quot;details_partial&quot;: 120,
+    &quot;unresolved_reference&quot;: 6,
+    &quot;identity_only&quot;: 593
+  },
+  &quot;prerequisite_status_counts&quot;: {
+    &quot;not_found&quot;: 17,
+    &quot;published&quot;: 103,
+    &quot;not_extracted&quot;: 599
+  },
+  &quot;unresolved_rule_sets&quot;: [
+    &quot;csus:sacramento:2026-2027:rule:prereq-CHEM-1A&quot;,
+    &quot;csus:sacramento:2026-2027:rule:prereq-CHEM-1E&quot;,
+    &quot;csus:sacramento:2026-2027:rule:prereq-CHEM-4&quot;,
+    &quot;csus:sacramento:2026-2027:rule:prereq-CSC-1&quot;,
+    &quot;csus:sacramento:2026-2027:rule:prereq-CSC-111&quot;,
+    &quot;csus:sacramento:2026-2027:rule:prereq-CSC-112&quot;,
+    &quot;csus:sacramento:2026-2027:rule:prereq-CSC-113&quot;,
+    &quot;csus:sacramento:2026-2027:rule:prereq-CSC-114&quot;,
+    &quot;csus:sacramento:2026-2027:rule:prereq-CSC-115&quot;,
+    &quot;csus:sacramento:2026-2027:rule:prereq-CSC-116&quot;,
+    &quot;csus:sacramento:2026-2027:rule:prereq-CSC-122&quot;,
+    &quot;csus:sacramento:2026-2027:rule:prereq-CSC-123&quot;,
+    &quot;csus:sacramento:2026-2027:rule:prereq-CSC-126&quot;,
+    &quot;csus:sacramento:2026-2027:rule:prereq-CSC-127&quot;,
+    &quot;csus:sacramento:2026-2027:rule:prereq-CSC-142&quot;,
+    &quot;csus:sacramento:2026-2027:rule:prereq-CSC-173&quot;,
+    &quot;csus:sacramento:2026-2027:rule:prereq-CSC-177&quot;,
+    &quot;csus:sacramento:2026-2027:rule:prereq-CSC-190&quot;,
+    &quot;csus:sacramento:2026-2027:rule:prereq-CSC-192&quot;,
+    &quot;csus:sacramento:2026-2027:rule:prereq-CSC-196A&quot;,
+    &quot;csus:sacramento:2026-2027:rule:prereq-CSC-22&quot;,
+    &quot;csus:sacramento:2026-2027:rule:prereq-CSC-8&quot;,
+    &quot;csus:sacramento:2026-2027:rule:prereq-CSC-80&quot;,
+    &quot;csus:sacramento:2026-2027:rule:prereq-CSC-8S&quot;,
+    &quot;csus:sacramento:2026-2027:rule:prereq-PHYS-5A&quot;,
+    &quot;csus:sacramento:2026-2027:rule:cs-curriculum&quot;,
+    &quot;csus:sacramento:2026-2027:rule:minor-curriculum&quot;,
+    &quot;csus:sacramento:2026-2027:rule:minor-admission&quot;,
+    &quot;csus:sacramento:2026-2027:rule:policy-upper-ge-entry&quot;,
+    &quot;csus:sacramento:2026-2027:rule:policy-composition&quot;,
+    &quot;csus:sacramento:2026-2027:rule:policy-gwar&quot;,
+    &quot;csus:sacramento:2026-2027:rule:policy-language&quot;,
+    &quot;csus:sacramento:2026-2027:rule:policy-american-institutions&quot;,
+    &quot;csus:sacramento:2026-2027:rule:policy-catalog-rights&quot;,
+    &quot;csus:sacramento:2026-2027:rule:policy-graduation-application&quot;
+  ],
+  &quot;potential_prerequisite_cycles&quot;: [],
+  &quot;concurrent_cycles&quot;: [
+    [
+      &quot;csus:sacramento:2026-2027:course:MATH-29B&quot;,
+      &quot;csus:sacramento:2026-2027:course:MATH-29M&quot;
+    ]
+  ],
+  &quot;cs_units&quot;: {
+    &quot;verified&quot;: true,
+    &quot;minimum&quot;: 78,
+    &quot;maximum&quot;: 81,
+    &quot;method&quot;: &quot;Actual course-unit intervals and single-course choices, plus fixed 2-unit activity and 9-unit elective allocations; before degree-wide overlap&quot;,
+    &quot;heading_conflict&quot;: &quot;Heading says 78; table says 78–81&quot;
+  },
+  &quot;postgres_execution&quot;: &quot;not_run; no PostgreSQL server was available in the execution environment&quot;,
+  &quot;coverage_status&quot;: &quot;partial; structural consistency is not completeness or eligibility certification&quot;
+}</pre><div class='table'><table><thead><tr><th>Issue</th><th>Severity</th><th>Details</th><th>Status</th></tr></thead><tbody><tr><td>source_conflict</td><td>warning</td><td>Major heading reports 78 units; detailed table totals 78–81. Structured category totals reproduce the table range.</td><td>open</td></tr><tr><td>source_conflict</td><td>blocking</td><td>Legacy A–F GE table and current numbered GE pattern coexist in the 2026–2027 catalog. Exact remaining GE units are not certified.</td><td>open</td></tr><tr><td>source_conflict</td><td>blocking</td><td>GE page says 34 completed units before upper GE; baccalaureate page says 45. No threshold selected.</td><td>open</td></tr><tr><td>source_conflict</td><td>warning</td><td>CPE 138 lists CSC 35, CSC 60, CSC 130; CSC 138 lists CSC 60 and CSC 130. Both remain separate versioned conditions.</td><td>open</td></tr><tr><td>ambiguous_legacy_reference</td><td>blocking</td><td>The current minor page still names ELM as an admission alternative. Its present availability and replacement are not verified.</td><td>open</td></tr><tr><td>enrollment_conflict</td><td>warning</td><td>CHEM 1E is listed as a CS science option but enrollment is restricted to engineering majors. Do not infer a CS exemption.</td><td>open</td></tr><tr><td>inventory_discrepancy</td><td>warning</td><td>The Theatre and Dance department lists a Musical Theatre minor absent from the central program index; requirements and current admission status remain unverified.</td><td>open</td></tr><tr><td>coverage_gap</td><td>warning</td><td>Central index deduplicated and supplemental Musical Theatre listing included. Every department, campus delivery location, umbrella page and unindexed track has not yet been reconciled. Counts describe discovered listings, not certified distinct academic majors.</td><td>open</td></tr><tr><td>classification_review</td><td>warning</td><td>Nursing and blended route listings may overlap underlying degrees. They are retained as pathways rather than added to the standalone major count.</td><td>open</td></tr><tr><td>coverage_gap</td><td>blocking</td><td>CSC elective numeric selector is preserved, but eligible course enumeration and graduate-exception approvals are not exhaustive. Missing CSC course blocks cannot be interpreted as nonexistent courses.</td><td>open</td></tr><tr><td>ambiguous_scope</td><td>warning</td><td>Exclusions such as 192–195 and 190–195 are preserved as numeric ranges. Suffix treatment and adviser-approved eligible-course pools require review; CSC 192 wording does not explicitly restrict the three additional courses to CSC.</td><td>open</td></tr><tr><td>coverage_gap</td><td>info</td><td>Selected courses have concise authored descriptions. Full original descriptive prose is not reproduced; remaining course descriptions have not been extracted.</td><td>open</td></tr><tr><td>partial_access</td><td>warning</td><td>Several direct HTML/PDF opens timed out. Official indexed course pages supplied partial sections; cached retrieval is not a live registrar or schedule check. Term Typically Offered is not a guaranteed term schedule.</td><td>open</td></tr><tr><td>source_ambiguity</td><td>warning</td><td>The official 5A table lists stand-alone lab courses including ASTR 6 and GEOG 11. Membership is retained, but sufficient lecture credits and laboratory pairing must be evaluated.</td><td>open</td></tr><tr><td>coverage_gap</td><td>blocking</td><td>Transfer certification exceptions, full approved writing/RE/American Institutions lists, substitutions, admissions policies, residency exceptions and program-specific policies outside CS remain incomplete.</td><td>open</td></tr><tr><td>coverage_gap</td><td>info</td><td>No program is marked fully extracted in this batch. CS major/minor curriculum structures are populated, but global policy conflicts and prerequisite-chain gaps prevent complete certification.</td><td>open</td></tr><tr><td>unresolved_course</td><td>warning</td><td>MATH 11 was referenced but no current course-description record was verified. Its identity record is not evidence that the course is currently offered.</td><td>open</td></tr><tr><td>unresolved_course</td><td>warning</td><td>CSC 121 was referenced but no current course-description record was verified. Its identity record is not evidence that the course is currently offered.</td><td>open</td></tr><tr><td>unresolved_course</td><td>warning</td><td>ART 97 was referenced but no current course-description record was verified. Its identity record is not evidence that the course is currently offered.</td><td>open</td></tr><tr><td>unresolved_course</td><td>warning</td><td>ART 142 was referenced but no current course-description record was verified. Its identity record is not evidence that the course is currently offered.</td><td>open</td></tr><tr><td>unresolved_course</td><td>warning</td><td>CSC 296Z was referenced but no current course-description record was verified. Its identity record is not evidence that the course is currently offered.</td><td>open</td></tr><tr><td>unresolved_course</td><td>warning</td><td>MATH 9 was referenced but no current course-description record was verified. Its identity record is not evidence that the course is currently offered.</td><td>open</td></tr></tbody></table></div></body></html>

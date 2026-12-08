@@ -1,0 +1,121 @@
+{
+ "explanation": null,
+ "interpretation": {
+  "model": "unavailable",
+  "note": "Read by the fixed phrase rules because the local model is not reachable; check that it is what you meant.",
+  "reader": "rules",
+  "rejected_because": ""
+ },
+ "kind": "proposal",
+ "message": "I completed SYNC 30",
+ "proposal": {
+  "action": null,
+  "candidates": [],
+  "committed": false,
+  "course": {
+   "course_code": "SYNC 30",
+   "course_id": 36,
+   "status": "locked",
+   "status_label": "Locked: prerequisites not met",
+   "title": "SYNTHETIC Data Structures"
+  },
+  "effects": [],
+  "facts": [
+   {
+    "citations": [
+     {
+      "excerpt": "SYNTHETIC statement",
+      "source_citation_id": 103,
+      "stated_catalog_edition": "SYNTHETIC 2091-2092",
+      "url": "https://synthetic-catalog.invalid/minor-selector-synthetic/catalog"
+     }
+    ],
+    "course_codes": [
+     "SYNC 30"
+    ],
+    "key": "F1",
+    "kind": "course_status",
+    "text": "SYNC 30 (SYNTHETIC Data Structures) is shown as \u201cLocked: prerequisites not met\u201d on your roadmap. SYNC 30 is blocked: some requisites are not met (SYNC 20)."
+   },
+   {
+    "citations": [
+     {
+      "excerpt": "SYNTHETIC statement",
+      "source_citation_id": 123,
+      "stated_catalog_edition": "SYNTHETIC 2091-2092",
+      "url": "https://synthetic-catalog.invalid/minor-selector-synthetic/catalog"
+     }
+    ],
+    "course_codes": [
+     "SYNC 30",
+     "SYNC 20"
+    ],
+    "key": "F2",
+    "kind": "prerequisite",
+    "text": "Not met for SYNC 30: SYNC 20, completed beforehand: not completed."
+   },
+   {
+    "citations": [
+     {
+      "excerpt": "SYNTHETIC statement",
+      "source_citation_id": 135,
+      "stated_catalog_edition": "SYNTHETIC 2091-2092",
+      "url": "https://synthetic-catalog.invalid/minor-selector-synthetic/catalog"
+     }
+    ],
+    "course_codes": [
+     "SYNC 30"
+    ],
+    "key": "F3",
+    "kind": "requirement",
+    "text": "SYNC 30 is listed in: SYNTHETIC Computing core [major]."
+   },
+   {
+    "citations": [],
+    "course_codes": [
+     "SYNC 30"
+    ],
+    "key": "F4",
+    "kind": "course_status",
+    "text": "Marking SYNC 30 completed from the roadmap or chat: SYNC 30 cannot be marked completed: it is locked until its prerequisites are met. SYNC 30 is blocked: some requisites are not met (SYNC 20). A locked (red) course cannot be marked complete from the roadmap or chat. If you completed it earlier or elsewhere, add it to your history under 'Edit starting point & history'."
+   }
+  ],
+  "intent": {
+   "course_code": "SYNC 30",
+   "course_title": null,
+   "courses": [
+    {
+     "code": "SYNC 30",
+     "title": null
+    }
+   ],
+   "experience": null,
+   "interpreted_by": "rules",
+   "kind": "mark_completed",
+   "minor": null
+  },
+  "items": [
+   {
+    "candidates": [],
+    "course": {
+     "course_code": "SYNC 30",
+     "course_id": 36,
+     "status": "locked",
+     "status_label": "Locked: prerequisites not met",
+     "title": "SYNTHETIC Data Structures"
+    },
+    "message": "SYNC 30 cannot be marked completed: it is locked until its prerequisites are met. SYNC 30 is blocked: some requisites are not met (SYNC 20). A locked (red) course cannot be marked complete from the roadmap or chat. If you completed it earlier or elsewhere, add it to your history under 'Edit starting point & history'.",
+    "position": 1,
+    "reference": "SYNC 30",
+    "status": "refused"
+   }
+  ],
+  "message": "SYNC 30 cannot be marked completed: it is locked until its prerequisites are met. SYNC 30 is blocked: some requisites are not met (SYNC 20). A locked (red) course cannot be marked complete from the roadmap or chat. If you completed it earlier or elsewhere, add it to your history under 'Edit starting point & history'.",
+  "open_questions": [],
+  "program": null,
+  "progress_version": 9,
+  "requires_confirmation": true,
+  "status": "refused",
+  "summary": "Record SYNC 30 as completed (self-reported)."
+ }
+}

@@ -1,0 +1,29 @@
+ACADEMIC ADVISOR AI — CLAUDE OPUS 5.5 EXECUTION CHUNK 0011
+COMBINED MAJOR AND OPTIONAL MINOR DEGREE AUDIT
+
+ROLE AND SCOPE
+Continue in the same Academic Advisor AI repository, inspect the existing code, preserve its architecture and already-completed work, and implement only this chunk. Provide fully typed, executable code and isolated tests covering normal, invalid, empty, edge and failure cases. Do not add hosted LLMs, fake catalog facts, placeholder modules, TODOs or direct model access to SQL. Run relevant tests and stop.
+
+OPTIONAL MINOR REQUIREMENTS (APPLY THROUGHOUT)
+- The selected degree plan is one major and an optional minor (default None), both tied to effective Sacramento State catalog rules. Mathematics minor is the initial example, never assume its specific course requirements without verified official evidence.
+- Both views must display the same combined prerequisite graph; represent a shared course once with links to multiple requirement groups. A filter/highlight can distinguish major, minor and shared pathways without changing data.
+- All student coursework stays independent of programs. Adding/removing a minor must recalculate green/orange applicability across major + minor + GE + general electives, while yellow/red remain based on eligibility. Do not double-count the same earned units.
+- University-specific double-use and restrictions must be explicitly verified; absent policies mean needs review, not guessed decisions. SQL-backed deterministic engines own the academic decision. Ollama may discuss options and propose a plan or minor change, but never write academic rules or bypass explicit student confirmation.
+- All plan changes must be reversible and transaction-safe, with persisted selections, source provenance, backend validation, accessible interactions, and tests.
+
+TASK FOR THIS CHUNK
+Extend the existing deterministic audit and prerequisite engines to evaluate a primary major PLUS zero or one selected minor. Keep the design extensible to multiple minors later without claiming support now.
+- Define a combined plan identified by institution, effective catalog(s), major and optional minor; validate allowed combinations and published program restrictions.
+- On adding/removing/changing a minor, preserve all student coursework, history, placement, completed status and selected roadmap view. Recalculate requirements, candidate course allocations, shared credit and outstanding courses atomically.
+- The same earned course may contribute to major and minor where university policy allows; never assume double counting is either allowed or forbidden. Apply confirmed university-specific rules and flag unresolved cases for review.
+- Return separate major, minor, GE, other graduation and overall progress alongside a combined graph. Never double-count earned units toward overall graduation totals; distinguish requirement satisfaction from total distinct units.
+- Classify green only for completed courses verified to count for AT LEAST ONE applicable requirement across major, minor, GE, electives or graduation. Orange only when no applicable requirement is confirmed AND the source rules are sufficiently complete; unknown is an explicit needs-review outcome. Yellow/red prerequisite logic remains course-based and shared across programs.
+- A completed MATH course formerly orange for Computer Science can turn green when Mathematics minor is selected if its match is validated; a completed CS course must not vanish merely because it is not relevant to the minor.
+- Construct a merged dependency DAG of all distinct required or candidate course nodes, with shared courses represented once. Retain provenance of each dependency and requirement; group or filter by major, minor, shared, GE without hiding necessary prerequisite ancestors.
+- Expose deterministic preview/apply use cases for add/remove/change minor and provide structured conflicts and unresolved policy reasons. Tests: no minor, math minor, shared major/minor course, GE overlap, two requirement uses vs distinct-unit counting, policy restrictions, unknown policies, changes in both directions, minor removal, changing major while preserving minor selection subject to validation, course eligibility and rollback.
+
+ACCEPTANCE
+- Use the existing services, repositories, schema and contracts; extend only where necessary.
+- Keep catalog verification and provenance explicit; no fabricated school policies.
+- Keep deterministic roadmap and degree-audit functionality fully usable without Ollama.
+- Report edited files, test commands and actual results, then stop.

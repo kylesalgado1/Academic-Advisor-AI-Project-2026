@@ -1,0 +1,30 @@
+{
+  "batch_id": "csus-2026-2027-01",
+  "catalog_version_id": "csus:sacramento:2026-2027",
+  "rag_records": 1138,
+  "coverage": "partial",
+  "table_counts": {
+    "institution": 1,
+    "campus": 1,
+    "catalog_version": 1,
+    "degree_type": 6,
+    "source_document": 18,
+    "citation": 1002,
+    "program": 233,
+    "program_version": 233,
+    "program_variant": 74,
+    "course": 719,
+    "course_version": 719,
+    "policy": 14,
+    "rule_set": 130,
+    "rule_node": 448,
+    "course_reference": 201,
+    "course_relationship": 1,
+    "ge_category": 16,
+    "ge_course_approval": 621,
+    "program_ge_rule": 11,
+    "overlap_policy": 3,
+    "extraction_issue": 22
+  },
+  "seed_sha256": "29b30b94e32491ef84de4d1325bfe2340d3bde9181d5a2f65aa8c20bb893d0a2"
+}

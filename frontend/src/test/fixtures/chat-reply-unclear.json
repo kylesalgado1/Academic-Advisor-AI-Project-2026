@@ -1,0 +1,80 @@
+{
+ "explanation": null,
+ "interpretation": {
+  "model": "unavailable",
+  "note": "Read by the fixed phrase rules because the local model is not reachable; check that it is what you meant.",
+  "reader": "rules",
+  "rejected_because": ""
+ },
+ "kind": "proposal",
+ "message": "I finished SYNTHETIC Programming",
+ "proposal": {
+  "action": null,
+  "candidates": [
+   {
+    "course_code": "SYNC 10",
+    "course_id": 34,
+    "status": "counts",
+    "status_label": "Completed: counts toward your plan",
+    "title": "SYNTHETIC Programming I"
+   },
+   {
+    "course_code": "SYNC 20",
+    "course_id": 35,
+    "status": "available",
+    "status_label": "Available to take",
+    "title": "SYNTHETIC Programming II"
+   }
+  ],
+  "committed": false,
+  "course": null,
+  "effects": [],
+  "facts": [],
+  "intent": {
+   "course_code": null,
+   "course_title": "SYNTHETIC Programming",
+   "courses": [
+    {
+     "code": null,
+     "title": "SYNTHETIC Programming"
+    }
+   ],
+   "experience": null,
+   "interpreted_by": "rules",
+   "kind": "mark_completed",
+   "minor": null
+  },
+  "items": [
+   {
+    "candidates": [
+     {
+      "course_code": "SYNC 10",
+      "course_id": 34,
+      "status": "counts",
+      "status_label": "Completed: counts toward your plan",
+      "title": "SYNTHETIC Programming I"
+     },
+     {
+      "course_code": "SYNC 20",
+      "course_id": 35,
+      "status": "available",
+      "status_label": "Available to take",
+      "title": "SYNTHETIC Programming II"
+     }
+    ],
+    "course": null,
+    "message": "No course in your plan's catalog has that title. Courses with similar titles: SYNC 10, SYNC 20.",
+    "position": 1,
+    "reference": "SYNTHETIC Programming",
+    "status": "needs_clarification"
+   }
+  ],
+  "message": "No course in your plan's catalog has that title. Courses with similar titles: SYNC 10, SYNC 20.",
+  "open_questions": [],
+  "program": null,
+  "progress_version": 9,
+  "requires_confirmation": true,
+  "status": "needs_clarification",
+  "summary": "Record completed courses."
+ }
+}

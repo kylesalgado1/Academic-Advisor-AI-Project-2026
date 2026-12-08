@@ -1,0 +1,57 @@
+ACADEMIC ADVISOR AI — CLAUDE OPUS 5.5 EXECUTION CHUNK 0024
+LOCAL OLLAMA SETUP, SMOKE TESTS, AND FULL ACCEPTANCE
+
+
+ROLE AND SCOPE
+Act as a senior engineer working in the existing Academic Advisor AI repository after completion of chunks 0001–0020. Implement only reliable local-model configuration, executable smoke tests, and integration checks. Do not rebuild, refactor unrelated modules, or alter deterministic degree-audit results.
+
+ENVIRONMENT AND DEFAULTS
+- Local Ollama server: http://127.0.0.1:11434 (configurable as OLLAMA_BASE_URL).
+- Chat model: qwen3:8b (configurable as OLLAMA_CHAT_MODEL; lower-resource option qwen3:4b).
+- Embedding model: embeddinggemma (configurable as OLLAMA_EMBED_MODEL).
+- No external hosted LLMs, API keys, cloud inference, or agent orchestration.
+
+TASKS
+1. Inspect the existing Ollama client, RAG index, retrieval, advisor service, API, frontend, configuration, and tests. Reuse the existing architecture.
+2. Ensure startup checks detect reachable Ollama service and installed chat/embedding models without crashing the degree planner. Expose a truthful 'AI advisor unavailable' UI state while SQL roadmap operations remain functional.
+3. Provide clear, actual commands to install/download Ollama models (`ollama pull qwen3:8b`, `ollama pull embeddinggemma`) and verify availability (`ollama list`). Document `ollama serve` only when a service is not already running, and avoid assuming the host OS.
+4. Implement an executable localhost-only smoke-test utility, without unnecessary dependencies, that verifies basic Ollama reachability, model presence, one chat response, one embedding vector, and bounded timeout/error reporting. Distinguish Ollama not installed, not started, model absent, timeout, malformed response, and success. Never download models automatically during tests.
+5. Add mocked unittest coverage for normal, empty, malformed, error, timeout, and model-missing cases. External live integration tests must be opt-in; do not require installed models for routine CI tests.
+6. Add opt-in integration tests for: sourced official catalog chunks -> embedding/retrieval -> SQL audit context -> grounded answer with working source citations; blocked red node explanation; major switch CS -> Health Science preserving records; orange/green correct classification; Ollama offline lexical fallback; and both visualization modes showing the same saved course statuses.
+7. Preserve strict source-version filters and provenance. Never allow a model response to promote unverified course equivalencies, prerequisites, catalog requirements, or completion status to verified facts. If catalog material cannot be verified, report unknown instead of fabricating.
+8. Record tested commands and actual results in an integration README. Run repository tests and builds, fix only defects introduced by this chunk, and stop.
+
+ACCEPTANCE CRITERIA
+- All essential degree-roadmap features work when Ollama is not running.
+- A developer with installed models can run a documented local end-to-end RAG test.
+- Regular unit tests do not require internet access, running models, or real student data.
+- All model/network errors are bounded, diagnosed, and do not corrupt progress data.
+- Tested source citations are tied to actual previously verified catalog passages.
+
+OUTPUT
+Report only files created/modified, commands/tests actually executed, results, and known blockers.
+
+PERSISTENT PROJECT CONSTRAINTS (APPLY TO EVERY CHUNK)
+- The student chooses Sacramento State and a catalog year, then Computer Science BS or Health Science BS. The degree roadmap supports rectangle cards (default) and circular nodes (alternative), with identical data and completion state; nodes are fixed and the graph can pan/zoom.
+- Prior to the first personalized roadmap, provide accessible onboarding to collect academic starting level and history. Examples of selectable starting points include CSC 10, CSC 15, CSC 20 and MATH 12, MATH 29, MATH 30, MATH 31, but present only courses verified against the selected catalog, and do not assume every listed course is a prerequisite, offered, or grants program credit.
+- Distinguish (a) reported/completed institutional credit, (b) verified transfer/AP/equivalency credit, (c) documented placement or waiver/permission, (d) planned starting course, and (e) experience without academic credit. A starting level is NEVER automatically a completed course. Unverified self-reports must stay labeled as self-reports.
+- Student progress is independent of major and preserved across program switches. Determine program applicability from official catalog rules, including GE/electives, before showing completed courses as orange. Do not infer that outside-major courses never count.
+- Four statuses: GREEN = marked complete and counts toward the selected degree; ORANGE = marked complete but no applicable requirement confirmed; YELLOW = not marked complete and confirmed eligible; RED = not marked complete and blocked by unmet prerequisites. When academic eligibility is unknown due to missing/unverified rules, show an explicit unknown/needs-review state rather than falsely yellow. Color alone never communicates status.
+- Yellow-to-green via clicking/tapping a node or via a chat-proposed action with explicit user confirmation. Red cannot be completed by ordinary clicks/chat. Green can be reversed with safeguards; update descendants consistently. Placement or approved exceptions may satisfy eligibility without granting completed credit; verified earned credits may count toward degree requirements.
+- Node interactions and chat interactions MUST call the SAME typed backend application service and transaction-safe APIs, never separate completion engines. The AI cannot write SQL, bypass prerequisite checks, fabricate earned credit, or change requirements. The model may interpret user phrasing and suggest a course-action request; server validates identity, course IDs, duplicate/ambiguous matches, permission, action, confirmation, and audit state before mutating anything.
+- Ollama is local optional infrastructure for RAG answers and interpreting chat requests. Defaults: OLLAMA_BASE_URL=http://127.0.0.1:11434, OLLAMA_CHAT_MODEL=qwen3:8b, OLLAMA_EMBED_MODEL=embeddinggemma. Deterministic roadmap and forms must run without Ollama. Never call hosted LLMs or introduce agent frameworks.
+- Test in isolation with fixtures clearly marked synthetic; production catalog rules must be from versioned official sources or explicitly pending review. Do not fabricate academic catalog facts.
+
+ADDITIONAL REQUIREMENTS FOR THIS CHUNK
+- End-to-end smoke and acceptance checks must cover onboarding from scratch, academic-start selection (completed vs placement vs planned vs self-taught), SQL persist/reload, major switch, rectangle/circle synchronization, chat preview/explicit confirm/apply/duplicate confirmation, denied locked-course updates, Ollama offline fallback, and RAG citations.
+
+MINOR-SPECIFIC REQUIREMENTS FOR THIS CHUNK
+- Add end-to-end tests: CS major with no minor -> add math minor -> see merged graph and shared courses -> switch circle/rectangle -> chat update course -> remove minor -> reload; verify history preserved, overlap not overcounted, and Ollama offline fallback.
+
+
+OPTIONAL MINOR REQUIREMENTS (APPLY THROUGHOUT)
+- The selected degree plan is one major and an optional minor (default None), both tied to effective Sacramento State catalog rules. Mathematics minor is the initial example, never assume its specific course requirements without verified official evidence.
+- Both views must display the same combined prerequisite graph; represent a shared course once with links to multiple requirement groups. A filter/highlight can distinguish major, minor and shared pathways without changing data.
+- All student coursework stays independent of programs. Adding/removing a minor must recalculate green/orange applicability across major + minor + GE + general electives, while yellow/red remain based on eligibility. Do not double-count the same earned units.
+- University-specific double-use and restrictions must be explicitly verified; absent policies mean needs review, not guessed decisions. SQL-backed deterministic engines own the academic decision. Ollama may discuss options and propose a plan or minor change, but never write academic rules or bypass explicit student confirmation.
+- All plan changes must be reversible and transaction-safe, with persisted selections, source provenance, backend validation, accessible interactions, and tests.

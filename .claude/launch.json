@@ -1,0 +1,194 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "advisor-backend",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": [
+        "-c",
+        "cd /Users/kylesalgado/KyleProjects/AcademicAdvisorProject2026/backend && exec .venv/bin/python -m academic_advisor"
+      ],
+      "port": 8000
+    },
+    {
+      "name": "advisor-frontend",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": [
+        "-c",
+        "cd /Users/kylesalgado/KyleProjects/AcademicAdvisorProject2026/frontend && exec npm run dev"
+      ],
+      "port": 5173
+    },
+    {
+      "name": "advisor-frontend-8001",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": [
+        "-c",
+        "cd /Users/kylesalgado/KyleProjects/AcademicAdvisorProject2026/frontend && ADVISOR_API_PROXY_TARGET=http://127.0.0.1:8001 exec npx vite --port 5173 --strictPort"
+      ],
+      "port": 5173
+    },
+    {
+      "name": "advisor-backend-8001",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": [
+        "-c",
+        "cd /Users/kylesalgado/KyleProjects/AcademicAdvisorProject2026/backend && ADVISOR_PORT=8001 exec .venv/bin/python -m academic_advisor"
+      ],
+      "port": 8001
+    },
+    {
+      "name": "ui-qa-backend",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": [
+        "-c",
+        "cd /Users/kylesalgado/KyleProjects/AcademicAdvisorProject2026/backend && ADVISOR_DATABASE_PATH=/private/tmp/claude-501/-Users-kylesalgado--claude-spares-spare-pRvwtK/0c211009-7f06-4708-a96c-421d93e638bf/scratchpad/qa/advisor.sqlite3 ADVISOR_PORT=8041 ADVISOR_SOURCE_VERIFICATION=off exec .venv/bin/python -m academic_advisor"
+      ],
+      "port": 8041
+    },
+    {
+      "name": "ui-qa-frontend",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": [
+        "-c",
+        "cd /Users/kylesalgado/KyleProjects/AcademicAdvisorProject2026/frontend && ADVISOR_API_PROXY_TARGET=http://127.0.0.1:8041 exec npx vite --port 5185 --strictPort"
+      ],
+      "port": 5185
+    },
+    {
+      "name": "ui-qa-before",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": [
+        "-c",
+        "cd /Users/kylesalgado/KyleProjects/AcademicAdvisorProject2026/frontend && ADVISOR_API_PROXY_TARGET=http://127.0.0.1:8041 exec npx vite preview --outDir /private/tmp/claude-501/-Users-kylesalgado--claude-spares-spare-pRvwtK/0c211009-7f06-4708-a96c-421d93e638bf/scratchpad/before-dist --port 5186 --strictPort"
+      ],
+      "port": 5186
+    },
+    {
+      "name": "validate-qa-backend",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": [
+        "-c",
+        "cd /Users/kylesalgado/KyleProjects/AcademicAdvisorProject2026/backend && ADVISOR_DATABASE_PATH=/private/tmp/claude-501/-Users-kylesalgado--claude-spares-spare-5nO1v1/5729d3d9-d73c-48b7-b166-5cb5fbe677d1/scratchpad/qa/advisor.sqlite3 ADVISOR_PORT=8042 ADVISOR_SOURCE_VERIFICATION=off exec .venv/bin/python -m academic_advisor"
+      ],
+      "port": 8042
+    },
+    {
+      "name": "validate-qa-frontend",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": [
+        "-c",
+        "cd /Users/kylesalgado/KyleProjects/AcademicAdvisorProject2026/frontend && ADVISOR_API_PROXY_TARGET=http://127.0.0.1:8042 exec npx vite --port 5187 --strictPort"
+      ],
+      "port": 5187
+    },
+    {
+      "name": "rows-qa-backend",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": [
+        "-c",
+        "cd /Users/kylesalgado/KyleProjects/AcademicAdvisorProject2026/backend && ADVISOR_DATABASE_PATH=/private/tmp/claude-501/-Users-kylesalgado--claude-spares-spare-IL8BWN/312bf473-8cf1-4046-8267-fabec3b0c991/scratchpad/qa/advisor.sqlite3 ADVISOR_PORT=8043 ADVISOR_SOURCE_VERIFICATION=off exec .venv/bin/python -m academic_advisor"
+      ],
+      "port": 8043
+    },
+    {
+      "name": "rows-qa-frontend",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": [
+        "-c",
+        "cd /Users/kylesalgado/KyleProjects/AcademicAdvisorProject2026/frontend && ADVISOR_API_PROXY_TARGET=http://127.0.0.1:8043 exec npx vite --port 5188 --strictPort"
+      ],
+      "port": 5188
+    },
+    {
+      "name": "check-qa-backend",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": [
+        "-c",
+        "cd /Users/kylesalgado/KyleProjects/AcademicAdvisorProject2026/backend && ADVISOR_DATABASE_PATH=/private/tmp/claude-501/-Users-kylesalgado--claude-spares-spare-onpHnT/fc71b3bf-e6e7-48f5-bba9-f1ac9b399599/scratchpad/qa/advisor.sqlite3 ADVISOR_PORT=8044 ADVISOR_SOURCE_VERIFICATION=off exec .venv/bin/python -m academic_advisor"
+      ],
+      "port": 8044
+    },
+    {
+      "name": "check-qa-frontend",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": [
+        "-c",
+        "cd /Users/kylesalgado/KyleProjects/AcademicAdvisorProject2026/frontend && ADVISOR_API_PROXY_TARGET=http://127.0.0.1:8044 exec npx vite --port 5189 --strictPort"
+      ],
+      "port": 5189
+    },
+    {
+      "name": "ipgate-qa-backend",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": [
+        "-c",
+        "cd /Users/kylesalgado/KyleProjects/AcademicAdvisorProject2026/backend && ADVISOR_DATABASE_PATH=/private/tmp/claude-501/s/210183793419/scratchpad/qa/advisor.sqlite3 ADVISOR_PORT=8045 ADVISOR_SOURCE_VERIFICATION=off exec .venv/bin/python -m academic_advisor"
+      ],
+      "port": 8045
+    },
+    {
+      "name": "ipgate-qa-frontend",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": [
+        "-c",
+        "cd /Users/kylesalgado/KyleProjects/AcademicAdvisorProject2026/frontend && ADVISOR_API_PROXY_TARGET=http://127.0.0.1:8045 exec npx vite --port 5190 --strictPort"
+      ],
+      "port": 5190
+    },
+    {
+      "name": "chart-qa",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": [
+        "-c",
+        "(cd /Users/kylesalgado/KyleProjects/AcademicAdvisorProject2026/backend && ADVISOR_DATABASE_PATH=/private/tmp/claude-501/s/588397079179/scratchpad/qa/advisor.sqlite3 ADVISOR_PORT=8046 ADVISOR_SOURCE_VERIFICATION=off .venv/bin/python -m academic_advisor) & cd /Users/kylesalgado/KyleProjects/AcademicAdvisorProject2026/frontend && ADVISOR_API_PROXY_TARGET=http://127.0.0.1:8046 exec npx vite --port 5191 --strictPort"
+      ],
+      "port": 5191
+    },
+    {
+      "name": "center-qa",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": [
+        "-c",
+        "(cd /Users/kylesalgado/KyleProjects/AcademicAdvisorProject2026/backend && ADVISOR_DATABASE_PATH=/private/tmp/claude-501/s/204750342430/scratchpad/qa/advisor.sqlite3 ADVISOR_PORT=8047 ADVISOR_SOURCE_VERIFICATION=off .venv/bin/python -m academic_advisor) & cd /Users/kylesalgado/KyleProjects/AcademicAdvisorProject2026/frontend && ADVISOR_API_PROXY_TARGET=http://127.0.0.1:8047 exec npx vite --port 5192 --strictPort"
+      ],
+      "port": 5192
+    },
+    {
+      "name": "addhist-qa",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": [
+        "-c",
+        "(cd /Users/kylesalgado/KyleProjects/AcademicAdvisorProject2026/backend && ADVISOR_DATABASE_PATH=/private/tmp/claude-501/s/068574569070/scratchpad/qa/advisor.sqlite3 ADVISOR_PORT=8049 ADVISOR_SOURCE_VERIFICATION=off .venv/bin/python -m academic_advisor) & cd /Users/kylesalgado/KyleProjects/AcademicAdvisorProject2026/frontend && ADVISOR_API_PROXY_TARGET=http://127.0.0.1:8049 exec npx vite --port 5194 --strictPort"
+      ],
+      "port": 5194
+    },
+    {
+      "name": "chooser-qa",
+      "runtimeExecutable": "/bin/zsh",
+      "runtimeArgs": [
+        "-c",
+        "(cd /Users/kylesalgado/KyleProjects/AcademicAdvisorProject2026/backend && ADVISOR_DATABASE_PATH=/private/tmp/claude-501/s/607060374985/scratchpad/qa/advisor.sqlite3 ADVISOR_PORT=8050 ADVISOR_SOURCE_VERIFICATION=off .venv/bin/python -m academic_advisor) & cd /Users/kylesalgado/KyleProjects/AcademicAdvisorProject2026/frontend && ADVISOR_API_PROXY_TARGET=http://127.0.0.1:8050 exec npx vite --port 5195 --strictPort"
+      ],
+      "port": 5195
+    },
+    {
+      "name": "window-qa",
+      "runtimeExecutable": "/bin/zsh",
+      "runtimeArgs": [
+        "-c",
+        "(cd /Users/kylesalgado/KyleProjects/AcademicAdvisorProject2026/backend && ADVISOR_DATABASE_PATH=/private/tmp/claude-501/s/761460619265/scratchpad/qa/advisor.sqlite3 ADVISOR_PORT=8051 ADVISOR_SOURCE_VERIFICATION=off .venv/bin/python -m academic_advisor) & cd /Users/kylesalgado/KyleProjects/AcademicAdvisorProject2026/frontend && ADVISOR_API_PROXY_TARGET=http://127.0.0.1:8051 exec npx vite --port 5196 --strictPort"
+      ],
+      "port": 5196
+    },
+    {
+      "name": "startblock-qa",
+      "runtimeExecutable": "/bin/zsh",
+      "runtimeArgs": [
+        "-c",
+        "(cd /Users/kylesalgado/KyleProjects/AcademicAdvisorProject2026/backend && ADVISOR_DATABASE_PATH=/private/tmp/claude-501/s/415710357430/scratchpad/qa/advisor.sqlite3 ADVISOR_PORT=8052 ADVISOR_SOURCE_VERIFICATION=off .venv/bin/python -m academic_advisor) & cd /Users/kylesalgado/KyleProjects/AcademicAdvisorProject2026/frontend && ADVISOR_API_PROXY_TARGET=http://127.0.0.1:8052 exec npx vite --port 5197 --strictPort"
+      ],
+      "port": 5197
+    }
+  ]
+}

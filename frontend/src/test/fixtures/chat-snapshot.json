@@ -1,0 +1,232 @@
+{
+ "can_complete": false,
+ "first_incomplete_step": "review",
+ "missing_required": [],
+ "profile": {
+  "coursework": [
+   {
+    "classification": "self_reported_completed",
+    "context_catalog_edition_id": 4,
+    "course_code": "SYNC 10",
+    "course_id": 34,
+    "grade": "A",
+    "origin": "onboarding",
+    "outcome": "completed",
+    "pending_resolution": false,
+    "recorded_at": "2091-02-01T12:00:00Z",
+    "ref": {
+     "kind": "course_attempt",
+     "record_id": 14
+    },
+    "term": null,
+    "units_x100": null,
+    "verification": null,
+    "verification_status": "self_reported"
+   },
+   {
+    "classification": "institution_verified_completed",
+    "context_catalog_edition_id": 4,
+    "course_code": "SYNR 30",
+    "course_id": 39,
+    "grade": "B",
+    "origin": "onboarding",
+    "outcome": "completed",
+    "pending_resolution": false,
+    "recorded_at": "2091-02-01T12:00:00Z",
+    "ref": {
+     "kind": "course_attempt",
+     "record_id": 15
+    },
+    "term": null,
+    "units_x100": null,
+    "verification": {
+     "source": "SYNTHETIC official transcript checked by the minor-selector fixture",
+     "verified_at": "2094-01-10T00:00:00Z"
+    },
+    "verification_status": "verified"
+   },
+   {
+    "classification": "self_reported_completed",
+    "context_catalog_edition_id": 4,
+    "course_code": "SYNR 31",
+    "course_id": 40,
+    "grade": "B",
+    "origin": "onboarding",
+    "outcome": "completed",
+    "pending_resolution": false,
+    "recorded_at": "2091-02-01T12:00:00Z",
+    "ref": {
+     "kind": "course_attempt",
+     "record_id": 16
+    },
+    "term": null,
+    "units_x100": null,
+    "verification": null,
+    "verification_status": "self_reported"
+   },
+   {
+    "classification": "self_reported_completed",
+    "context_catalog_edition_id": 4,
+    "course_code": "SYNG 1",
+    "course_id": 45,
+    "grade": "A",
+    "origin": "onboarding",
+    "outcome": "completed",
+    "pending_resolution": false,
+    "recorded_at": "2091-02-01T12:00:00Z",
+    "ref": {
+     "kind": "course_attempt",
+     "record_id": 17
+    },
+    "term": null,
+    "units_x100": null,
+    "verification": null,
+    "verification_status": "self_reported"
+   },
+   {
+    "classification": "self_reported_completed",
+    "context_catalog_edition_id": 4,
+    "course_code": "SYNE 5",
+    "course_id": 47,
+    "grade": "B",
+    "origin": "onboarding",
+    "outcome": "completed",
+    "pending_resolution": false,
+    "recorded_at": "2091-02-01T12:00:00Z",
+    "ref": {
+     "kind": "course_attempt",
+     "record_id": 18
+    },
+    "term": null,
+    "units_x100": null,
+    "verification": null,
+    "verification_status": "self_reported"
+   }
+  ],
+  "display_name": "Synthetic Minor Selector Student",
+  "experiences": [],
+  "external_credits": [],
+  "has_history": true,
+  "issues": [],
+  "placements": [
+   {
+    "classification": "placement_or_permission",
+    "course_code": "SYNR 40",
+    "course_id": 41,
+    "description": "SYNTHETIC placement result: Linear Algebra",
+    "kind": "placement",
+    "origin": "onboarding",
+    "placement_code": "SYNTHETIC-R40",
+    "recorded_at": "2091-02-01T12:00:00Z",
+    "ref": {
+     "kind": "eligibility_evidence",
+     "record_id": 3
+    },
+    "term": null,
+    "verification": {
+     "source": "SYNTHETIC official transcript checked by the minor-selector fixture",
+     "verified_at": "2094-01-10T00:00:00Z"
+    },
+    "verification_status": "verified"
+   }
+  ],
+  "plan": {
+   "catalog_year": {
+    "catalog_edition_id": 4,
+    "end_year": 2095,
+    "key": "2094-2095",
+    "label": "SYNTHETIC 2094-2095 Catalog",
+    "provenance_id": 100,
+    "publication_status": "published",
+    "start_year": 2094
+   },
+   "major": {
+    "catalog_edition_id": 4,
+    "degree_designation": "BS",
+    "program_edition_id": 7,
+    "program_key": "minor-selector-computing",
+    "provenance_id": 129,
+    "role": "major",
+    "selected_at": "2091-02-01T12:00:00Z",
+    "title": "SYNTHETIC Computing BS"
+   },
+   "minor": null,
+   "university_id": 3,
+   "university_name": "SYNTHETIC University minor-selector-synthetic (test fixture, not a real catalog)"
+  },
+  "prior_coursework_note": null,
+  "progress_version": 9,
+  "starting_points": [],
+  "student_id": 7
+ },
+ "questions": [
+  {
+   "answer": "provided",
+   "answered_at": "2091-02-01T12:00:00Z",
+   "is_answered": true,
+   "is_missing": false,
+   "question": {
+    "allowed_answers": [
+     "provided"
+    ],
+    "key": "catalog_year",
+    "required": true,
+    "step": "catalog_year",
+    "subject": null
+   }
+  },
+  {
+   "answer": "provided",
+   "answered_at": "2091-02-01T12:00:00Z",
+   "is_answered": true,
+   "is_missing": false,
+   "question": {
+    "allowed_answers": [
+     "provided"
+    ],
+    "key": "major",
+    "required": true,
+    "step": "major",
+    "subject": null
+   }
+  },
+  {
+   "answer": "none",
+   "answered_at": "2091-02-01T12:00:00Z",
+   "is_answered": true,
+   "is_missing": false,
+   "question": {
+    "allowed_answers": [
+     "none",
+     "provided",
+     "unsure"
+    ],
+    "key": "minor",
+    "required": false,
+    "step": "minor",
+    "subject": null
+   }
+  },
+  {
+   "answer": "provided",
+   "answered_at": "2091-02-01T12:00:00Z",
+   "is_answered": true,
+   "is_missing": false,
+   "question": {
+    "allowed_answers": [
+     "none",
+     "provided",
+     "unsure"
+    ],
+    "key": "academic_history",
+    "required": true,
+    "step": "academic_history",
+    "subject": null
+   }
+  }
+ ],
+ "roadmap_ready": true,
+ "session": null,
+ "state": "complete",
+ "student_id": 7
+}

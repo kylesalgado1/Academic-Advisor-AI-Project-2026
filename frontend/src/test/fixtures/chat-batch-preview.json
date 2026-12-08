@@ -1,0 +1,323 @@
+{
+ "can_confirm": true,
+ "confirmation": {
+  "consent": [],
+  "expires_at": "2091-02-01T12:10:00Z",
+  "progress_version": 9,
+  "proposal_ids": [
+   15,
+   16
+  ],
+  "token": "SYNTHETIC-chat-batch-token-0000000000000000"
+ },
+ "items": [
+  {
+   "command": {
+    "claim": "self_reported_completion",
+    "evidence_kind": null,
+    "grade": null,
+    "operation": "mark_completed",
+    "placement_code": null,
+    "term": null
+   },
+   "decision": {
+    "allowed": true,
+    "changes": [
+     {
+      "claim": "self_reported_completion",
+      "course_attempt_id": null,
+      "course_code": "SYNC 20",
+      "course_id": 35,
+      "evidence_kind": null,
+      "grade": null,
+      "kind": "record_completion",
+      "message": "Record SYNC 20 as completed, as self-reported planning data.",
+      "placement_code": null,
+      "replaces": null,
+      "requested": true,
+      "term": null
+     }
+    ],
+    "claim": "self_reported_completion",
+    "claim_label": "Self-reported completion: not verified against an official transcript",
+    "code": "allowed",
+    "completion": null,
+    "confirmable": true,
+    "consent": [],
+    "course_code": "SYNC 20",
+    "course_id": 35,
+    "eligibility": {
+     "bases": [
+      "institutional_completion"
+     ],
+     "catalog_edition_id": 4,
+     "co_enrollment": [],
+     "co_enrollment_versions": [],
+     "course_code": "SYNC 20",
+     "course_id": 35,
+     "course_version_id": 38,
+     "diagnostics": [],
+     "evidence_used": [
+      {
+       "basis": "institutional_completion",
+       "course_id": 34,
+       "effect": "satisfies",
+       "grade": "A",
+       "is_self_reported": true,
+       "kind": "course_attempt",
+       "message": "SYNC 10 attempt (completed, grade A, self-reported, entered via onboarding): met by a completed course.",
+       "origin": "onboarding",
+       "reason": "completed",
+       "record_id": 14,
+       "term": null,
+       "verification": "self_reported"
+      }
+     ],
+     "message": "SYNC 20 can be taken: its requisites are met (based on self-reported records).",
+     "missing": [],
+     "notes": [],
+     "policy": "self_reported_and_verified",
+     "provenance_id": 122,
+     "reason": "requisites_met",
+     "relies_on_self_reported": true,
+     "requisite_rule_id": 41,
+     "rule_review_status": "verified",
+     "rule_source_text": null,
+     "rule_structure": "expression",
+     "status": "eligible",
+     "tree": {
+      "children": [
+       {
+        "children": [],
+        "condition_code": null,
+        "condition_text": null,
+        "course_code": "SYNC 10",
+        "course_id": 34,
+        "course_version_id": 37,
+        "evidence": [
+         {
+          "basis": "institutional_completion",
+          "course_id": 34,
+          "effect": "satisfies",
+          "grade": "A",
+          "is_self_reported": true,
+          "kind": "course_attempt",
+          "message": "SYNC 10 attempt (completed, grade A, self-reported, entered via onboarding): met by a completed course.",
+          "origin": "onboarding",
+          "reason": "completed",
+          "record_id": 14,
+          "term": null,
+          "verification": "self_reported"
+         }
+        ],
+        "kind": "course",
+        "message": "SYNC 10 with a grade of C- or better, completed beforehand: met by a completed course (self-reported).",
+        "min_grade": "C-",
+        "node_id": 51,
+        "outcome": "satisfied",
+        "reason": "completed",
+        "timing": "prior"
+       }
+      ],
+      "condition_code": null,
+      "condition_text": null,
+      "course_code": null,
+      "course_id": null,
+      "course_version_id": null,
+      "evidence": [],
+      "kind": "all_of",
+      "message": "All of 1 requirements: all of these are met.",
+      "min_grade": null,
+      "node_id": 50,
+      "outcome": "satisfied",
+      "reason": "all_met",
+      "timing": null
+     }
+    },
+    "kept": [],
+    "message": "SYNC 20 will be recorded as completed, as self-reported planning data.",
+    "notices": [
+     "Completions marked in the planner are self-reported planning data: they are labeled as such and are not an official transcript."
+    ],
+    "operation": "mark_completed",
+    "status": "available",
+    "verdict": "allowed"
+   },
+   "included": true,
+   "message": "SYNC 20 will be recorded as completed, as self-reported planning data.",
+   "position": 1,
+   "proposal_id": 15,
+   "related_position": null,
+   "resolution": {
+    "candidates": [],
+    "course": {
+     "course_code": "SYNC 20",
+     "course_id": 35,
+     "on_roadmap": true,
+     "status": "available",
+     "titles": [
+      "SYNTHETIC Programming II"
+     ]
+    },
+    "matched_by": [
+     "course_id"
+    ],
+    "message": "The course is SYNC 20.",
+    "resolved": true,
+    "status": "resolved"
+   },
+   "status": "ready",
+   "status_changes": [
+    {
+     "after": "counts",
+     "before": "available",
+     "course_code": "SYNC 20",
+     "course_id": 35,
+     "message": "SYNC 20 (self-reported) counts toward 'SYNTHETIC Computing core' in the major."
+    },
+    {
+     "after": "available",
+     "before": "locked",
+     "course_code": "SYNC 30",
+     "course_id": 36,
+     "message": "SYNC 30 can be taken: its requisites are met (based on self-reported records)."
+    }
+   ]
+  },
+  {
+   "command": {
+    "claim": "self_reported_completion",
+    "evidence_kind": null,
+    "grade": null,
+    "operation": "mark_completed",
+    "placement_code": null,
+    "term": null
+   },
+   "decision": {
+    "allowed": true,
+    "changes": [
+     {
+      "claim": "self_reported_completion",
+      "course_attempt_id": null,
+      "course_code": "SYNG 2",
+      "course_id": 46,
+      "evidence_kind": null,
+      "grade": null,
+      "kind": "record_completion",
+      "message": "Record SYNG 2 as completed, as self-reported planning data.",
+      "placement_code": null,
+      "replaces": null,
+      "requested": true,
+      "term": null
+     }
+    ],
+    "claim": "self_reported_completion",
+    "claim_label": "Self-reported completion: not verified against an official transcript",
+    "code": "allowed",
+    "completion": null,
+    "confirmable": true,
+    "consent": [],
+    "course_code": "SYNG 2",
+    "course_id": 46,
+    "eligibility": {
+     "bases": [],
+     "catalog_edition_id": 4,
+     "co_enrollment": [],
+     "co_enrollment_versions": [],
+     "course_code": "SYNG 2",
+     "course_id": 46,
+     "course_version_id": 49,
+     "diagnostics": [],
+     "evidence_used": [],
+     "message": "SYNG 2 has no prerequisites or corequisites in its published rule.",
+     "missing": [],
+     "notes": [],
+     "policy": "self_reported_and_verified",
+     "provenance_id": 120,
+     "reason": "no_requisites",
+     "relies_on_self_reported": false,
+     "requisite_rule_id": 39,
+     "rule_review_status": "verified",
+     "rule_source_text": null,
+     "rule_structure": "none",
+     "status": "eligible",
+     "tree": null
+    },
+    "kept": [],
+    "message": "SYNG 2 will be recorded as completed, as self-reported planning data.",
+    "notices": [
+     "Completions marked in the planner are self-reported planning data: they are labeled as such and are not an official transcript."
+    ],
+    "operation": "mark_completed",
+    "status": "available",
+    "verdict": "allowed"
+   },
+   "included": true,
+   "message": "SYNG 2 will be recorded as completed, as self-reported planning data.",
+   "position": 2,
+   "proposal_id": 16,
+   "related_position": null,
+   "resolution": {
+    "candidates": [],
+    "course": {
+     "course_code": "SYNG 2",
+     "course_id": 46,
+     "on_roadmap": true,
+     "status": "available",
+     "titles": [
+      "SYNTHETIC Graduation Writing"
+     ]
+    },
+    "matched_by": [
+     "course_id"
+    ],
+    "message": "The course is SYNG 2.",
+    "resolved": true,
+    "status": "resolved"
+   },
+   "status": "ready",
+   "status_changes": [
+    {
+     "after": "counts",
+     "before": "available",
+     "course_code": "SYNG 2",
+     "course_id": 46,
+     "message": "SYNG 2 (self-reported) counts toward 'SYNTHETIC Graduation writing' in the graduation requirements."
+    }
+   ]
+  }
+ ],
+ "plan": {
+  "catalog_edition_id": 4,
+  "major_program_edition_id": 7,
+  "minor_program_edition_id": null
+ },
+ "progress_version": 9,
+ "proposed_by": "assistant",
+ "requires_consent": false,
+ "source": "chat",
+ "status_changes": [
+  {
+   "after": "counts",
+   "before": "available",
+   "course_code": "SYNC 20",
+   "course_id": 35,
+   "message": "SYNC 20 (self-reported) counts toward 'SYNTHETIC Computing core' in the major."
+  },
+  {
+   "after": "available",
+   "before": "locked",
+   "course_code": "SYNC 30",
+   "course_id": 36,
+   "message": "SYNC 30 can be taken: its requisites are met (based on self-reported records)."
+  },
+  {
+   "after": "counts",
+   "before": "available",
+   "course_code": "SYNG 2",
+   "course_id": 46,
+   "message": "SYNG 2 (self-reported) counts toward 'SYNTHETIC Graduation writing' in the graduation requirements."
+  }
+ ],
+ "student_id": 7
+}

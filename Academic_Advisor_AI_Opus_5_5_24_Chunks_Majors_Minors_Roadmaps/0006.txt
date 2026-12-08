@@ -1,0 +1,49 @@
+ACADEMIC ADVISOR AI — CLAUDE OPUS 5.5 EXECUTION CHUNK 0006
+CATALOG PARSING AND REVIEWABLE EXTRACTION
+
+
+ROLE AND PROJECT
+Act as a senior engineer implementing a production-quality, local-first academic degree roadmap. Target Python 3.12+ (FastAPI, SQLite), React + TypeScript, React Flow, Tailwind CSS, and lightweight accessible animation. Local Ollama-powered RAG and chat actions are implemented in later dedicated chunks; core rules and onboarding remain fully deterministic. The initial university is California State University, Sacramento (Sacramento State), with Computer Science BS and Health Science BS. UI offers a default rectangular course-node graph and an alternate circular-node graph, with the same shared backend state.
+
+GLOBAL RULES FOR EVERY CHUNK
+- Work in the existing repository. Inspect relevant files first; preserve established architecture and code already completed by earlier chunks. Do not restart or replace unrelated work.
+- Implement ONLY this chunk, including integration with existing modules as needed. Write complete executable code, not placeholders, stubs, fake implementations, TODOs, or unverified academic rules.
+- Separate academic history (what the student took), prerequisite eligibility (what may be taken), and degree audit (what counts toward current program). Never let an LLM determine eligibility or degree completion.
+- Academic records and catalog requirements must be versioned by applicable catalog year and sourced from verified official material. If reliable source data is unavailable, record that fact and fail safely: do not fabricate courses, prerequisites, equivalencies, degree fulfillment, or catalog rules.
+- Use strict Python typing, PEP 8, typed TypeScript, restrained dependencies, parameterized SQL, and proper transactions. Build on existing repository tooling and conventions.
+- Include focused automated tests for happy path, invalid input, empty cases, boundary cases, and relevant failure modes. Run the appropriate tests and report actual commands/results. Fix issues attributable to this chunk.
+- Preserve existing public contracts unless a change is essential; update callers and tests together when changing a contract.
+- Do not call hosted LLM services or add agent orchestration. Ollama is optional for explanations and proposed chat actions; core roadmap and onboarding must work without it.
+- Do not claim work was done unless it was executed. If blocked by inaccessible official sites, explain the blocker and implement only safely verifiable infrastructure.
+- At the end, output a concise summary of files changed, commands/tests run, and any verified blocking issue. Stop; do not start the next chunk.
+
+TASK FOR THIS CHUNK
+Implement structured extraction of course codes, titles, units, major requirement groups, alternatives, and prerequisite text from archived official documents. Keep a strong boundary between candidate extraction and published approved rules. Output typed candidate records with exact source section and location, parse warnings, and uncertainty markers. Model prerequisite Boolean AND/OR and corequisites without reducing them to simple flat lists. Handle HTML tables and nested requirement alternatives carefully. For unclear grammar or inaccessible source pages, flag the candidate for review rather than guessing. Build tests with explicitly synthetic HTML samples.
+
+ACCEPTANCE CRITERIA
+- Candidate extraction is deterministic and source-linked.
+- Ambiguous requirements are never silently promoted to verified rules.
+- AND/OR and corequisite expressions survive parsing where reliably supported.
+- Tests cover unexpected HTML structure, empty documents, duplicate course codes, and malformed values.
+
+PERSISTENT PROJECT CONSTRAINTS (APPLY TO EVERY CHUNK)
+- The student chooses Sacramento State and a catalog year, then Computer Science BS or Health Science BS. The degree roadmap supports rectangle cards (default) and circular nodes (alternative), with identical data and completion state; nodes are fixed and the graph can pan/zoom.
+- Prior to the first personalized roadmap, provide accessible onboarding to collect academic starting level and history. Examples of selectable starting points include CSC 10, CSC 15, CSC 20 and MATH 12, MATH 29, MATH 30, MATH 31, but present only courses verified against the selected catalog, and do not assume every listed course is a prerequisite, offered, or grants program credit.
+- Distinguish (a) reported/completed institutional credit, (b) verified transfer/AP/equivalency credit, (c) documented placement or waiver/permission, (d) planned starting course, and (e) experience without academic credit. A starting level is NEVER automatically a completed course. Unverified self-reports must stay labeled as self-reports.
+- Student progress is independent of major and preserved across program switches. Determine program applicability from official catalog rules, including GE/electives, before showing completed courses as orange. Do not infer that outside-major courses never count.
+- Four statuses: GREEN = marked complete and counts toward the selected degree; ORANGE = marked complete but no applicable requirement confirmed; YELLOW = not marked complete and confirmed eligible; RED = not marked complete and blocked by unmet prerequisites. When academic eligibility is unknown due to missing/unverified rules, show an explicit unknown/needs-review state rather than falsely yellow. Color alone never communicates status.
+- Yellow-to-green via clicking/tapping a node or via a chat-proposed action with explicit user confirmation. Red cannot be completed by ordinary clicks/chat. Green can be reversed with safeguards; update descendants consistently. Placement or approved exceptions may satisfy eligibility without granting completed credit; verified earned credits may count toward degree requirements.
+- Node interactions and chat interactions MUST call the SAME typed backend application service and transaction-safe APIs, never separate completion engines. The AI cannot write SQL, bypass prerequisite checks, fabricate earned credit, or change requirements. The model may interpret user phrasing and suggest a course-action request; server validates identity, course IDs, duplicate/ambiguous matches, permission, action, confirmation, and audit state before mutating anything.
+- Ollama is local optional infrastructure for RAG answers and interpreting chat requests. Defaults: OLLAMA_BASE_URL=http://127.0.0.1:11434, OLLAMA_CHAT_MODEL=qwen3:8b, OLLAMA_EMBED_MODEL=embeddinggemma. Deterministic roadmap and forms must run without Ollama. Never call hosted LLMs or introduce agent frameworks.
+- Test in isolation with fixtures clearly marked synthetic; production catalog rules must be from versioned official sources or explicitly pending review. Do not fabricate academic catalog facts.
+
+MINOR-SPECIFIC REQUIREMENTS FOR THIS CHUNK
+- Extraction shapes must support minor requirement groups and major/minor overlap policies, maintaining explicit evidence per policy.
+
+
+OPTIONAL MINOR REQUIREMENTS (APPLY THROUGHOUT)
+- The selected degree plan is one major and an optional minor (default None), both tied to effective Sacramento State catalog rules. Mathematics minor is the initial example, never assume its specific course requirements without verified official evidence.
+- Both views must display the same combined prerequisite graph; represent a shared course once with links to multiple requirement groups. A filter/highlight can distinguish major, minor and shared pathways without changing data.
+- All student coursework stays independent of programs. Adding/removing a minor must recalculate green/orange applicability across major + minor + GE + general electives, while yellow/red remain based on eligibility. Do not double-count the same earned units.
+- University-specific double-use and restrictions must be explicitly verified; absent policies mean needs review, not guessed decisions. SQL-backed deterministic engines own the academic decision. Ollama may discuss options and propose a plan or minor change, but never write academic rules or bypass explicit student confirmation.
+- All plan changes must be reversible and transaction-safe, with persisted selections, source provenance, backend validation, accessible interactions, and tests.

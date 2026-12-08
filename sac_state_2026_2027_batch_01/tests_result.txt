@@ -1,0 +1,20 @@
+Command: python -m unittest discover -s tests -v
+Runtime: Python 3.12
+Result: 27 tests passed; 0 failures; 0 errors.
+Recorded run duration: 0.769 seconds.
+
+Coverage includes the populated dataset, duplicate IDs and natural keys,
+missing references, cross-catalog and cross-institution assignments, invalid
+credit intervals, rule-tree cycles and missing roots, empty groups, missing
+selector predicates, false completion flags, concurrency and placement logic,
+course-derived CS unit totals, RAG identifiers, nested RAG conditions, SQL
+escaping, deterministic exports, empty/invalid input, missing files, and
+atomic-write failures preserving existing files.
+
+Data validation: PASS; 4,474 rows across 21 tables.
+Warnings: 6 unresolved course descriptions and 1 concurrent-enrollment cycle.
+Open extraction issues remain in validation_report.html and dataset.json.
+Full extraction and student eligibility are not certified.
+
+PostgreSQL execution: NOT RUN. No database server available in this environment.
+HTML source structure checked; browser rendering unavailable in this environment.

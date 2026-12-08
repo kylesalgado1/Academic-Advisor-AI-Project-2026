@@ -1,0 +1,199 @@
+{
+ "can_confirm": true,
+ "confirmation": {
+  "consent": [],
+  "expires_at": "2091-02-01T12:10:00Z",
+  "progress_version": 10,
+  "proposal_ids": [
+   21
+  ],
+  "token": "SYNTHETIC-journey-batch-token-0000000000000"
+ },
+ "items": [
+  {
+   "command": {
+    "claim": "self_reported_completion",
+    "evidence_kind": null,
+    "grade": null,
+    "operation": "mark_completed",
+    "placement_code": null,
+    "term": null
+   },
+   "decision": {
+    "allowed": true,
+    "changes": [
+     {
+      "claim": "self_reported_completion",
+      "course_attempt_id": null,
+      "course_code": "SYNR 41",
+      "course_id": 42,
+      "evidence_kind": null,
+      "grade": null,
+      "kind": "record_completion",
+      "message": "Record SYNR 41 as completed, as self-reported planning data.",
+      "placement_code": null,
+      "replaces": null,
+      "requested": true,
+      "term": null
+     }
+    ],
+    "claim": "self_reported_completion",
+    "claim_label": "Self-reported completion: not verified against an official transcript",
+    "code": "allowed",
+    "completion": null,
+    "confirmable": true,
+    "consent": [],
+    "course_code": "SYNR 41",
+    "course_id": 42,
+    "eligibility": {
+     "bases": [
+      "institutional_completion"
+     ],
+     "catalog_edition_id": 4,
+     "co_enrollment": [],
+     "co_enrollment_versions": [],
+     "course_code": "SYNR 41",
+     "course_id": 42,
+     "course_version_id": 45,
+     "diagnostics": [],
+     "evidence_used": [
+      {
+       "basis": "institutional_completion",
+       "course_id": 40,
+       "effect": "satisfies",
+       "grade": "B",
+       "is_self_reported": true,
+       "kind": "course_attempt",
+       "message": "SYNR 31 attempt (completed, grade B, self-reported, entered via onboarding): met by a completed course.",
+       "origin": "onboarding",
+       "reason": "completed",
+       "record_id": 23,
+       "term": null,
+       "verification": "self_reported"
+      }
+     ],
+     "message": "SYNR 41 can be taken: its requisites are met (based on self-reported records).",
+     "missing": [],
+     "notes": [],
+     "policy": "self_reported_and_verified",
+     "provenance_id": 127,
+     "reason": "requisites_met",
+     "relies_on_self_reported": true,
+     "requisite_rule_id": 46,
+     "rule_review_status": "verified",
+     "rule_source_text": null,
+     "rule_structure": "expression",
+     "status": "eligible",
+     "tree": {
+      "children": [
+       {
+        "children": [],
+        "condition_code": null,
+        "condition_text": null,
+        "course_code": "SYNR 31",
+        "course_id": 40,
+        "course_version_id": 43,
+        "evidence": [
+         {
+          "basis": "institutional_completion",
+          "course_id": 40,
+          "effect": "satisfies",
+          "grade": "B",
+          "is_self_reported": true,
+          "kind": "course_attempt",
+          "message": "SYNR 31 attempt (completed, grade B, self-reported, entered via onboarding): met by a completed course.",
+          "origin": "onboarding",
+          "reason": "completed",
+          "record_id": 23,
+          "term": null,
+          "verification": "self_reported"
+         }
+        ],
+        "kind": "course",
+        "message": "SYNR 31, completed beforehand: met by a completed course (self-reported).",
+        "min_grade": null,
+        "node_id": 63,
+        "outcome": "satisfied",
+        "reason": "completed",
+        "timing": "prior"
+       }
+      ],
+      "condition_code": null,
+      "condition_text": null,
+      "course_code": null,
+      "course_id": null,
+      "course_version_id": null,
+      "evidence": [],
+      "kind": "all_of",
+      "message": "All of 1 requirements: all of these are met.",
+      "min_grade": null,
+      "node_id": 62,
+      "outcome": "satisfied",
+      "reason": "all_met",
+      "timing": null
+     }
+    },
+    "kept": [],
+    "message": "SYNR 41 will be recorded as completed, as self-reported planning data.",
+    "notices": [
+     "Completions marked in the planner are self-reported planning data: they are labeled as such and are not an official transcript."
+    ],
+    "operation": "mark_completed",
+    "status": "available",
+    "verdict": "allowed"
+   },
+   "included": true,
+   "message": "SYNR 41 will be recorded as completed, as self-reported planning data.",
+   "position": 1,
+   "proposal_id": 21,
+   "related_position": null,
+   "resolution": {
+    "candidates": [],
+    "course": {
+     "course_code": "SYNR 41",
+     "course_id": 42,
+     "on_roadmap": true,
+     "status": "available",
+     "titles": [
+      "SYNTHETIC Discrete Structures"
+     ]
+    },
+    "matched_by": [
+     "course_id"
+    ],
+    "message": "The course is SYNR 41.",
+    "resolved": true,
+    "status": "resolved"
+   },
+   "status": "ready",
+   "status_changes": [
+    {
+     "after": "counts",
+     "before": "available",
+     "course_code": "SYNR 41",
+     "course_id": 42,
+     "message": "SYNR 41 (self-reported) counts toward 'SYNTHETIC Mathematics elective (choose 1)' in the minor."
+    }
+   ]
+  }
+ ],
+ "plan": {
+  "catalog_edition_id": 4,
+  "major_program_edition_id": 7,
+  "minor_program_edition_id": 9
+ },
+ "progress_version": 10,
+ "proposed_by": "assistant",
+ "requires_consent": false,
+ "source": "chat",
+ "status_changes": [
+  {
+   "after": "counts",
+   "before": "available",
+   "course_code": "SYNR 41",
+   "course_id": 42,
+   "message": "SYNR 41 (self-reported) counts toward 'SYNTHETIC Mathematics elective (choose 1)' in the minor."
+  }
+ ],
+ "student_id": 8
+}

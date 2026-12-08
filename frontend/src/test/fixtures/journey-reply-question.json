@@ -1,0 +1,124 @@
+{
+ "explanation": {
+  "answer": "SYNC 30 (SYNTHETIC Data Structures) is shown as \u201cLocked: prerequisites not met\u201d on your roadmap. SYNC 30 is blocked: some requisites are not met (SYNC 20). Not met for SYNC 30: SYNC 20, completed beforehand: not completed.",
+  "facts": [
+   {
+    "citations": [
+     {
+      "excerpt": "SYNTHETIC statement",
+      "source_citation_id": 129,
+      "stated_catalog_edition": "SYNTHETIC 2091-2092",
+      "url": "https://synthetic-catalog.invalid/minor-selector-synthetic/catalog"
+     },
+     {
+      "excerpt": "SYNTHETIC statement",
+      "source_citation_id": 131,
+      "stated_catalog_edition": "SYNTHETIC 2091-2092",
+      "url": "https://synthetic-catalog.invalid/minor-selector-synthetic/catalog"
+     }
+    ],
+    "course_codes": [],
+    "key": "F1",
+    "kind": "plan",
+    "text": "Your plan: the SYNTHETIC Computing BS major, catalog year SYNTHETIC 2094-2095 Catalog, with the SYNTHETIC Mathematics minor. SYNTHETIC University minor-selector-synthetic (test fixture, not a real catalog)."
+   },
+   {
+    "citations": [
+     {
+      "excerpt": "SYNTHETIC statement",
+      "source_citation_id": 103,
+      "stated_catalog_edition": "SYNTHETIC 2091-2092",
+      "url": "https://synthetic-catalog.invalid/minor-selector-synthetic/catalog"
+     }
+    ],
+    "course_codes": [
+     "SYNC 30"
+    ],
+    "key": "F2",
+    "kind": "course_status",
+    "text": "SYNC 30 (SYNTHETIC Data Structures) is shown as \u201cLocked: prerequisites not met\u201d on your roadmap. SYNC 30 is blocked: some requisites are not met (SYNC 20)."
+   },
+   {
+    "citations": [
+     {
+      "excerpt": "SYNTHETIC statement",
+      "source_citation_id": 123,
+      "stated_catalog_edition": "SYNTHETIC 2091-2092",
+      "url": "https://synthetic-catalog.invalid/minor-selector-synthetic/catalog"
+     }
+    ],
+    "course_codes": [
+     "SYNC 30",
+     "SYNC 20"
+    ],
+    "key": "F3",
+    "kind": "prerequisite",
+    "text": "Not met for SYNC 30: SYNC 20, completed beforehand: not completed."
+   },
+   {
+    "citations": [
+     {
+      "excerpt": "SYNTHETIC statement",
+      "source_citation_id": 135,
+      "stated_catalog_edition": "SYNTHETIC 2091-2092",
+      "url": "https://synthetic-catalog.invalid/minor-selector-synthetic/catalog"
+     }
+    ],
+    "course_codes": [
+     "SYNC 30"
+    ],
+    "key": "F4",
+    "kind": "requirement",
+    "text": "SYNC 30 is listed in: SYNTHETIC Computing core [major]."
+   },
+   {
+    "citations": [],
+    "course_codes": [
+     "SYNC 30"
+    ],
+    "key": "F5",
+    "kind": "course_status",
+    "text": "Marking SYNC 30 completed from the roadmap or chat: SYNC 30 cannot be marked completed: it is locked until its prerequisites are met. SYNC 30 is blocked: some requisites are not met (SYNC 20). A locked (red) course cannot be marked complete from the roadmap or chat. If you completed it earlier or elsewhere, add it to your history under 'Edit starting point & history'."
+   }
+  ],
+  "model": "qwen3:8b",
+  "narrative": [],
+  "narrative_message": "The local model is not reachable (Ollama is not installed or not running); showing verified facts and catalog quotes only.",
+  "narrative_problem": "",
+  "narrative_status": "unavailable",
+  "notices": [
+   {
+    "code": "source_text_not_verified_rule",
+    "text": "These passages are quoted from archived official catalog pages. They explain; they do not decide. Eligibility, degree progress, and course status come only from the published catalog rules checked by the roadmap, and a passage never replaces them."
+   },
+   {
+    "code": "advisor_decides_nothing",
+    "text": "Verified facts come from the roadmap's deterministic checks of published catalog rules and your records. The optional local model only words an explanation from them and from the quoted catalog text; it decides nothing and changes nothing."
+   }
+  ],
+  "open_questions": [],
+  "progress_version": 11,
+  "question": "Why is SYNC 30 locked?",
+  "retrieval": {
+   "fallback_reason": "no_embeddings",
+   "mode": "lexical",
+   "status": "index_empty",
+   "unanswered": "No official catalog pages are indexed for this university yet."
+  },
+  "sources": [],
+  "subjects": [
+   "SYNC 30"
+  ],
+  "target_program": null,
+  "topic": "course"
+ },
+ "interpretation": {
+  "model": "not_asked",
+  "note": null,
+  "reader": null,
+  "rejected_because": ""
+ },
+ "kind": "explanation",
+ "message": "Why is SYNC 30 locked?",
+ "proposal": null
+}

@@ -1,0 +1,144 @@
+{
+ "explanation": null,
+ "interpretation": {
+  "model": "unavailable",
+  "note": "Read by the fixed phrase rules because the local model is not reachable; check that it is what you meant.",
+  "reader": "rules",
+  "rejected_because": ""
+ },
+ "kind": "proposal",
+ "message": "I completed SYNR 41",
+ "proposal": {
+  "action": {
+   "change": null,
+   "courses": [
+    {
+     "code": null,
+     "course_id": 42,
+     "title": null
+    }
+   ],
+   "kind": "course_commands",
+   "operation": "mark_completed"
+  },
+  "candidates": [],
+  "committed": false,
+  "course": {
+   "course_code": "SYNR 41",
+   "course_id": 42,
+   "status": "available",
+   "status_label": "Available to take",
+   "title": "SYNTHETIC Discrete Structures"
+  },
+  "effects": [
+   "Adds a self-reported completion of SYNR 41; it stays labeled self-reported until verified against an official transcript.",
+   "Courses that need it are checked again; the roadmap shows any that become available.",
+   "Nothing changes until you confirm."
+  ],
+  "facts": [
+   {
+    "citations": [
+     {
+      "excerpt": "SYNTHETIC statement",
+      "source_citation_id": 109,
+      "stated_catalog_edition": "SYNTHETIC 2091-2092",
+      "url": "https://synthetic-catalog.invalid/minor-selector-synthetic/catalog"
+     }
+    ],
+    "course_codes": [
+     "SYNR 41"
+    ],
+    "key": "F1",
+    "kind": "course_status",
+    "text": "SYNR 41 (SYNTHETIC Discrete Structures) is shown as \u201cAvailable to take\u201d on your roadmap. SYNR 41 can be taken: its requisites are met (based on self-reported records)."
+   },
+   {
+    "citations": [
+     {
+      "excerpt": "SYNTHETIC statement",
+      "source_citation_id": 127,
+      "stated_catalog_edition": "SYNTHETIC 2091-2092",
+      "url": "https://synthetic-catalog.invalid/minor-selector-synthetic/catalog"
+     }
+    ],
+    "course_codes": [
+     "SYNR 41"
+    ],
+    "key": "F2",
+    "kind": "prerequisite",
+    "text": "Every prerequisite of SYNR 41 is met. SYNR 41 can be taken: its requisites are met (based on self-reported records)."
+   },
+   {
+    "citations": [
+     {
+      "excerpt": "SYNTHETIC statement",
+      "source_citation_id": 140,
+      "stated_catalog_edition": "SYNTHETIC 2091-2092",
+      "url": "https://synthetic-catalog.invalid/minor-selector-synthetic/catalog"
+     }
+    ],
+    "course_codes": [
+     "SYNR 41"
+    ],
+    "key": "F3",
+    "kind": "requirement",
+    "text": "SYNR 41 is listed in: SYNTHETIC Mathematics elective (choose 1) (one of several options) [minor]."
+   },
+   {
+    "citations": [],
+    "course_codes": [
+     "SYNR 41"
+    ],
+    "key": "F4",
+    "kind": "course_status",
+    "text": "Marking SYNR 41 completed from the roadmap or chat: SYNR 41 will be recorded as completed, as self-reported planning data."
+   }
+  ],
+  "intent": {
+   "course_code": "SYNR 41",
+   "course_title": null,
+   "courses": [
+    {
+     "code": "SYNR 41",
+     "title": null
+    }
+   ],
+   "experience": null,
+   "interpreted_by": "rules",
+   "kind": "mark_completed",
+   "minor": null
+  },
+  "items": [
+   {
+    "candidates": [],
+    "course": {
+     "course_code": "SYNR 41",
+     "course_id": 42,
+     "status": "available",
+     "status_label": "Available to take",
+     "title": "SYNTHETIC Discrete Structures"
+    },
+    "message": "SYNR 41 will be recorded as completed, as self-reported planning data.",
+    "position": 1,
+    "reference": "SYNR 41",
+    "status": "ready"
+   }
+  ],
+  "message": "SYNR 41 will be recorded as completed, as self-reported planning data.",
+  "open_questions": [
+   {
+    "code": "relies_on_self_reported",
+    "course_codes": [
+     "SYNR 41"
+    ],
+    "key": "U1",
+    "text": "Your eligibility for SYNR 41 relies on self-reported coursework that has not been checked against an official transcript."
+   }
+  ],
+  "program": null,
+  "progress_version": 10,
+  "requires_confirmation": true,
+  "status": "ready",
+  "summary": "Record SYNR 41 as completed (self-reported)."
+ }
+}

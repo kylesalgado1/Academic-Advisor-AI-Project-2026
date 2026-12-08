@@ -1,0 +1,19 @@
+{
+ "base_url": "http://127.0.0.1:11434",
+ "chat_model": {
+  "name": "qwen3:8b",
+  "pull_command": "ollama pull qwen3:8b",
+  "state": "installed"
+ },
+ "checked_at": "2094-01-15T12:00:00Z",
+ "detail": null,
+ "embedding_model": {
+  "name": "embeddinggemma",
+  "pull_command": "ollama pull embeddinggemma",
+  "state": "installed"
+ },
+ "message": "The local AI advisor is available: Ollama 0.0.0-synthetic at http://127.0.0.1:11434 has the chat model qwen3:8b. The embedding model embeddinggemma is installed for catalog-text search.",
+ "ollama": "reachable",
+ "state": "available",
+ "version": "0.0.0-synthetic"
+}

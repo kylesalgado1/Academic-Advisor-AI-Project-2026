@@ -1,0 +1,219 @@
+{
+ "explanation": null,
+ "interpretation": {
+  "model": "used",
+  "note": null,
+  "reader": "model",
+  "rejected_because": ""
+ },
+ "kind": "proposal",
+ "message": "I completed SYNC 20 and SYNG 2",
+ "proposal": {
+  "action": {
+   "change": null,
+   "courses": [
+    {
+     "code": null,
+     "course_id": 35,
+     "title": null
+    },
+    {
+     "code": null,
+     "course_id": 46,
+     "title": null
+    }
+   ],
+   "kind": "course_commands",
+   "operation": "mark_completed"
+  },
+  "candidates": [],
+  "committed": false,
+  "course": null,
+  "effects": [
+   "Adds a self-reported completion of SYNC 20; it stays labeled self-reported until verified against an official transcript.",
+   "Adds a self-reported completion of SYNG 2; it stays labeled self-reported until verified against an official transcript.",
+   "The changes are previewed together and applied together, or not at all.",
+   "Nothing changes until you confirm."
+  ],
+  "facts": [
+   {
+    "citations": [
+     {
+      "excerpt": "SYNTHETIC statement",
+      "source_citation_id": 102,
+      "stated_catalog_edition": "SYNTHETIC 2091-2092",
+      "url": "https://synthetic-catalog.invalid/minor-selector-synthetic/catalog"
+     }
+    ],
+    "course_codes": [
+     "SYNC 20"
+    ],
+    "key": "F1",
+    "kind": "course_status",
+    "text": "SYNC 20 (SYNTHETIC Programming II) is shown as \u201cAvailable to take\u201d on your roadmap. SYNC 20 can be taken: its requisites are met (based on self-reported records)."
+   },
+   {
+    "citations": [
+     {
+      "excerpt": "SYNTHETIC statement",
+      "source_citation_id": 122,
+      "stated_catalog_edition": "SYNTHETIC 2091-2092",
+      "url": "https://synthetic-catalog.invalid/minor-selector-synthetic/catalog"
+     }
+    ],
+    "course_codes": [
+     "SYNC 20"
+    ],
+    "key": "F2",
+    "kind": "prerequisite",
+    "text": "Every prerequisite of SYNC 20 is met. SYNC 20 can be taken: its requisites are met (based on self-reported records)."
+   },
+   {
+    "citations": [
+     {
+      "excerpt": "SYNTHETIC statement",
+      "source_citation_id": 135,
+      "stated_catalog_edition": "SYNTHETIC 2091-2092",
+      "url": "https://synthetic-catalog.invalid/minor-selector-synthetic/catalog"
+     }
+    ],
+    "course_codes": [
+     "SYNC 20"
+    ],
+    "key": "F3",
+    "kind": "requirement",
+    "text": "SYNC 20 is listed in: SYNTHETIC Computing core [major]."
+   },
+   {
+    "citations": [],
+    "course_codes": [
+     "SYNC 20"
+    ],
+    "key": "F4",
+    "kind": "course_status",
+    "text": "Marking SYNC 20 completed from the roadmap or chat: SYNC 20 will be recorded as completed, as self-reported planning data."
+   },
+   {
+    "citations": [
+     {
+      "excerpt": "SYNTHETIC statement",
+      "source_citation_id": 113,
+      "stated_catalog_edition": "SYNTHETIC 2091-2092",
+      "url": "https://synthetic-catalog.invalid/minor-selector-synthetic/catalog"
+     }
+    ],
+    "course_codes": [
+     "SYNG 2"
+    ],
+    "key": "F5",
+    "kind": "course_status",
+    "text": "SYNG 2 (SYNTHETIC Graduation Writing) is shown as \u201cAvailable to take\u201d on your roadmap. SYNG 2 has no prerequisites or corequisites in its published rule."
+   },
+   {
+    "citations": [
+     {
+      "excerpt": "SYNTHETIC statement",
+      "source_citation_id": 120,
+      "stated_catalog_edition": "SYNTHETIC 2091-2092",
+      "url": "https://synthetic-catalog.invalid/minor-selector-synthetic/catalog"
+     }
+    ],
+    "course_codes": [
+     "SYNG 2"
+    ],
+    "key": "F6",
+    "kind": "prerequisite",
+    "text": "Every prerequisite of SYNG 2 is met. SYNG 2 has no prerequisites or corequisites in its published rule."
+   },
+   {
+    "citations": [
+     {
+      "excerpt": "SYNTHETIC statement",
+      "source_citation_id": 146,
+      "stated_catalog_edition": "SYNTHETIC 2091-2092",
+      "url": "https://synthetic-catalog.invalid/minor-selector-synthetic/catalog"
+     }
+    ],
+    "course_codes": [
+     "SYNG 2"
+    ],
+    "key": "F7",
+    "kind": "requirement",
+    "text": "SYNG 2 is listed in: SYNTHETIC Graduation writing [graduation]."
+   },
+   {
+    "citations": [],
+    "course_codes": [
+     "SYNG 2"
+    ],
+    "key": "F8",
+    "kind": "course_status",
+    "text": "Marking SYNG 2 completed from the roadmap or chat: SYNG 2 will be recorded as completed, as self-reported planning data."
+   }
+  ],
+  "intent": {
+   "course_code": "SYNC 20",
+   "course_title": null,
+   "courses": [
+    {
+     "code": "SYNC 20",
+     "title": null
+    },
+    {
+     "code": "SYNG 2",
+     "title": null
+    }
+   ],
+   "experience": null,
+   "interpreted_by": "model",
+   "kind": "mark_completed",
+   "minor": null
+  },
+  "items": [
+   {
+    "candidates": [],
+    "course": {
+     "course_code": "SYNC 20",
+     "course_id": 35,
+     "status": "available",
+     "status_label": "Available to take",
+     "title": "SYNTHETIC Programming II"
+    },
+    "message": "SYNC 20 will be recorded as completed, as self-reported planning data.",
+    "position": 1,
+    "reference": "SYNC 20",
+    "status": "ready"
+   },
+   {
+    "candidates": [],
+    "course": {
+     "course_code": "SYNG 2",
+     "course_id": 46,
+     "status": "available",
+     "status_label": "Available to take",
+     "title": "SYNTHETIC Graduation Writing"
+    },
+    "message": "SYNG 2 will be recorded as completed, as self-reported planning data.",
+    "position": 2,
+    "reference": "SYNG 2",
+    "status": "ready"
+   }
+  ],
+  "message": "Of the courses you named, 2 of 2 can be recorded as completed.",
+  "open_questions": [
+   {
+    "code": "relies_on_self_reported",
+    "course_codes": [
+     "SYNC 20"
+    ],
+    "key": "U1",
+    "text": "Your eligibility for SYNC 20 relies on self-reported coursework that has not been checked against an official transcript."
+   }
+  ],
+  "program": null,
+  "progress_version": 9,
+  "requires_confirmation": true,
+  "status": "ready",
+  "summary": "Record completed courses: SYNC 20 and SYNG 2."
+ }
+}

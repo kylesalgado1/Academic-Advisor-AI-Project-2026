@@ -1,0 +1,894 @@
+{
+ "can_apply": true,
+ "change": {
+  "kind": "add_minor",
+  "program_edition_id": 9
+ },
+ "changes_plan": true,
+ "conflicts": [],
+ "course_changes": [
+  {
+   "after": "counts",
+   "after_reason": "applied_to_requirement",
+   "before": "does_not_count",
+   "before_reason": "no_matching_requirement",
+   "course_code": "SYNR 31",
+   "course_id": 40,
+   "message": "SYNR 31 (self-reported) counts toward 'SYNTHETIC Calculus sequence' in the minor."
+  }
+ ],
+ "current_check": {
+  "can_apply": true,
+  "combination": null,
+  "conflicts": [],
+  "double_use": [],
+  "issues": [],
+  "major": {
+   "catalog_edition_id": 4,
+   "degree_designation": "BS",
+   "kind": "major",
+   "program_edition_id": 7,
+   "program_id": 6,
+   "program_key": "minor-selector-computing",
+   "provenance_id": 129,
+   "title": "SYNTHETIC Computing BS",
+   "total_units_x100": null,
+   "university_id": 3
+  },
+  "minor": null,
+  "minor_support": null,
+  "notes": [],
+  "plan": {
+   "catalog_edition_id": 4,
+   "major_program_edition_id": 7,
+   "minor_program_edition_id": null
+  },
+  "unresolved": []
+ },
+ "current_combined": {
+  "catalog_edition": {
+   "catalog_edition_id": 4,
+   "end_year": 2095,
+   "key": "2094-2095",
+   "label": "SYNTHETIC 2094-2095 Catalog",
+   "provenance_id": 100,
+   "publication_status": "published",
+   "published_at": "2091-01-15T12:00:00Z",
+   "start_year": 2094,
+   "university_id": 3
+  },
+  "catalog_edition_ids": [
+   4
+  ],
+  "major": {
+   "catalog_edition_id": 4,
+   "degree_designation": "BS",
+   "kind": "major",
+   "program_edition_id": 7,
+   "program_id": 6,
+   "program_key": "minor-selector-computing",
+   "provenance_id": 129,
+   "title": "SYNTHETIC Computing BS",
+   "total_units_x100": null,
+   "university_id": 3
+  },
+  "minor": null,
+  "spec": {
+   "catalog_edition_id": 4,
+   "major_program_edition_id": 7,
+   "minor_program_edition_id": null
+  },
+  "university": {
+   "key": "minor-selector-synthetic",
+   "name": "SYNTHETIC University minor-selector-synthetic (test fixture, not a real catalog)",
+   "short_name": null,
+   "university_id": 3
+  }
+ },
+ "current_plan": {
+  "catalog_edition_id": 4,
+  "major_program_edition_id": 7,
+  "minor_program_edition_id": null
+ },
+ "current_progress": {
+  "general_education": {
+   "availability": "verified",
+   "catalog_edition_id": 4,
+   "counted_courses": [
+    45
+   ],
+   "definitive": true,
+   "message": "General education: met.",
+   "program_edition": null,
+   "reason": "requirement_met",
+   "requirements": [
+    {
+     "message": "Met (1 of 1 required parts complete).",
+     "provenance_id": 144,
+     "reason": "requirement_met",
+     "requirement_group_id": 17,
+     "requirement_set_id": 15,
+     "review_status": "verified",
+     "scope": "general_education",
+     "set_title": "SYNTHETIC general_education requirements",
+     "status": "satisfied",
+     "title": "SYNTHETIC Written communication"
+    }
+   ],
+   "scope": "general_education",
+   "shared_courses": [],
+   "status": "satisfied",
+   "tally": {
+    "not_satisfied": 0,
+    "partially_satisfied": 0,
+    "satisfied": 1,
+    "total": 1,
+    "undetermined": 0
+   },
+   "units": {
+    "certain_x100": 300,
+    "possible_x100": 0,
+    "required_x100": null
+   }
+  },
+  "graduation": {
+   "availability": "verified",
+   "catalog_edition_id": 4,
+   "counted_courses": [],
+   "definitive": true,
+   "message": "The graduation requirements: not met.",
+   "program_edition": null,
+   "reason": "not_met",
+   "requirements": [
+    {
+     "message": "Not met (0 of 1 required parts complete).",
+     "provenance_id": 146,
+     "reason": "not_met",
+     "requirement_group_id": 18,
+     "requirement_set_id": 16,
+     "review_status": "verified",
+     "scope": "graduation",
+     "set_title": "SYNTHETIC graduation requirements",
+     "status": "not_satisfied",
+     "title": "SYNTHETIC Graduation writing"
+    }
+   ],
+   "scope": "graduation",
+   "shared_courses": [],
+   "status": "not_satisfied",
+   "tally": {
+    "not_satisfied": 1,
+    "partially_satisfied": 0,
+    "satisfied": 0,
+    "total": 1,
+    "undetermined": 0
+   },
+   "units": {
+    "certain_x100": 0,
+    "possible_x100": 0,
+    "required_x100": null
+   }
+  },
+  "major": {
+   "availability": "verified",
+   "catalog_edition_id": 4,
+   "counted_courses": [
+    34,
+    39
+   ],
+   "definitive": true,
+   "message": "SYNTHETIC Computing BS (the major): partly met.",
+   "program_edition": {
+    "catalog_edition_id": 4,
+    "degree_designation": "BS",
+    "kind": "major",
+    "program_edition_id": 7,
+    "program_id": 6,
+    "program_key": "minor-selector-computing",
+    "provenance_id": 129,
+    "title": "SYNTHETIC Computing BS",
+    "total_units_x100": null,
+    "university_id": 3
+   },
+   "reason": "partially_met",
+   "requirements": [
+    {
+     "message": "Partly met (2 of 4 required parts complete).",
+     "provenance_id": 135,
+     "reason": "partially_met",
+     "requirement_group_id": 12,
+     "requirement_set_id": 11,
+     "review_status": "verified",
+     "scope": "major",
+     "set_title": "SYNTHETIC major requirements",
+     "status": "partially_satisfied",
+     "title": "SYNTHETIC Computing core"
+    }
+   ],
+   "scope": "major",
+   "shared_courses": [],
+   "status": "partially_satisfied",
+   "tally": {
+    "not_satisfied": 0,
+    "partially_satisfied": 1,
+    "satisfied": 0,
+    "total": 1,
+    "undetermined": 0
+   },
+   "units": {
+    "certain_x100": 600,
+    "possible_x100": 0,
+    "required_x100": null
+   }
+  },
+  "minor": null,
+  "overall": {
+   "courses_counting": 3,
+   "courses_not_counting": 2,
+   "courses_undetermined": 0,
+   "distinct_units": {
+    "certain_x100": 900,
+    "possible_x100": 0,
+    "required_x100": null
+   },
+   "double_counted_units_x100": 0,
+   "message": "The degree plan: partly met.",
+   "reason": "partially_met",
+   "requirement_uses": 3,
+   "rules_complete": true,
+   "shared_courses": [],
+   "status": "partially_satisfied"
+  },
+  "plan": {
+   "catalog_edition_id": 4,
+   "major_program_edition_id": 7,
+   "minor_program_edition_id": null
+  },
+  "progress_version": 9,
+  "shared": []
+ },
+ "notices": [
+  "Each course's units count once toward your degree total, even when it counts toward both the major and the minor; a course counts toward both only where a verified university policy allows it.",
+  "Your recorded coursework, transfer and exam credit, placement, starting courses, and experience stay exactly as they are; only what they count toward is recalculated."
+ ],
+ "preserved": {
+  "course_attempts": 5,
+  "eligibility_evidence": 1,
+  "experiences": 0,
+  "external_credits": 0,
+  "starting_courses": 0
+ },
+ "progress_version": 9,
+ "proposed_check": {
+  "can_apply": true,
+  "combination": {
+   "basis": "policy",
+   "outcome": "allowed",
+   "policy_ids": [
+    2
+   ]
+  },
+  "conflicts": [],
+  "double_use": [
+   {
+    "counterpart_scope": "major",
+    "counterpart_set_id": 11,
+    "decision": {
+     "basis": "policy",
+     "outcome": "allowed",
+     "policy_ids": [
+      1
+     ]
+    },
+    "minor_set_id": 13
+   },
+   {
+    "counterpart_scope": "general_education",
+    "counterpart_set_id": 15,
+    "decision": {
+     "basis": "policy",
+     "outcome": "allowed",
+     "policy_ids": [
+      1
+     ]
+    },
+    "minor_set_id": 13
+   },
+   {
+    "counterpart_scope": "graduation",
+    "counterpart_set_id": 16,
+    "decision": {
+     "basis": "policy",
+     "outcome": "allowed",
+     "policy_ids": [
+      1
+     ]
+    },
+    "minor_set_id": 13
+   }
+  ],
+  "issues": [
+   {
+    "code": "combination_allowed",
+    "message": "A verified catalog policy allows combining SYNTHETIC Computing BS with SYNTHETIC Mathematics minor.",
+    "policy_ids": [
+     2
+    ],
+    "program_edition_id": 9,
+    "provenance_ids": [
+     148
+    ],
+    "related_program_edition_id": 7,
+    "scope": "minor",
+    "severity": "note"
+   },
+   {
+    "code": "double_use_allowed",
+    "message": "A verified policy lets one course count toward both SYNTHETIC Mathematics minor and the major; its units still count once toward the degree total.",
+    "policy_ids": [
+     1
+    ],
+    "program_edition_id": 9,
+    "provenance_ids": [
+     147
+    ],
+    "related_program_edition_id": 7,
+    "scope": "major",
+    "severity": "note"
+   },
+   {
+    "code": "double_use_allowed",
+    "message": "A verified policy lets one course count toward both SYNTHETIC Mathematics minor and general education; its units still count once toward the degree total.",
+    "policy_ids": [
+     1
+    ],
+    "program_edition_id": 9,
+    "provenance_ids": [
+     147
+    ],
+    "related_program_edition_id": null,
+    "scope": "general_education",
+    "severity": "note"
+   },
+   {
+    "code": "double_use_allowed",
+    "message": "A verified policy lets one course count toward both SYNTHETIC Mathematics minor and the graduation requirements; its units still count once toward the degree total.",
+    "policy_ids": [
+     1
+    ],
+    "program_edition_id": 9,
+    "provenance_ids": [
+     147
+    ],
+    "related_program_edition_id": null,
+    "scope": "graduation",
+    "severity": "note"
+   }
+  ],
+  "major": {
+   "catalog_edition_id": 4,
+   "degree_designation": "BS",
+   "kind": "major",
+   "program_edition_id": 7,
+   "program_id": 6,
+   "program_key": "minor-selector-computing",
+   "provenance_id": 129,
+   "title": "SYNTHETIC Computing BS",
+   "total_units_x100": null,
+   "university_id": 3
+  },
+  "minor": {
+   "catalog_edition_id": 4,
+   "degree_designation": null,
+   "kind": "minor",
+   "program_edition_id": 9,
+   "program_id": 8,
+   "program_key": "minor-selector-mathematics",
+   "provenance_id": 131,
+   "title": "SYNTHETIC Mathematics minor",
+   "total_units_x100": null,
+   "university_id": 3
+  },
+  "minor_support": {
+   "availability": "verified",
+   "definitive_audit": true,
+   "guidance": [],
+   "major_double_use": "verified",
+   "selectable": true,
+   "sharing_policy_ids": [
+    1
+   ],
+   "support": "supported"
+  },
+  "notes": [
+   {
+    "code": "combination_allowed",
+    "message": "A verified catalog policy allows combining SYNTHETIC Computing BS with SYNTHETIC Mathematics minor.",
+    "policy_ids": [
+     2
+    ],
+    "program_edition_id": 9,
+    "provenance_ids": [
+     148
+    ],
+    "related_program_edition_id": 7,
+    "scope": "minor",
+    "severity": "note"
+   },
+   {
+    "code": "double_use_allowed",
+    "message": "A verified policy lets one course count toward both SYNTHETIC Mathematics minor and the major; its units still count once toward the degree total.",
+    "policy_ids": [
+     1
+    ],
+    "program_edition_id": 9,
+    "provenance_ids": [
+     147
+    ],
+    "related_program_edition_id": 7,
+    "scope": "major",
+    "severity": "note"
+   },
+   {
+    "code": "double_use_allowed",
+    "message": "A verified policy lets one course count toward both SYNTHETIC Mathematics minor and general education; its units still count once toward the degree total.",
+    "policy_ids": [
+     1
+    ],
+    "program_edition_id": 9,
+    "provenance_ids": [
+     147
+    ],
+    "related_program_edition_id": null,
+    "scope": "general_education",
+    "severity": "note"
+   },
+   {
+    "code": "double_use_allowed",
+    "message": "A verified policy lets one course count toward both SYNTHETIC Mathematics minor and the graduation requirements; its units still count once toward the degree total.",
+    "policy_ids": [
+     1
+    ],
+    "program_edition_id": 9,
+    "provenance_ids": [
+     147
+    ],
+    "related_program_edition_id": null,
+    "scope": "graduation",
+    "severity": "note"
+   }
+  ],
+  "plan": {
+   "catalog_edition_id": 4,
+   "major_program_edition_id": 7,
+   "minor_program_edition_id": 9
+  },
+  "unresolved": []
+ },
+ "proposed_combined": {
+  "catalog_edition": {
+   "catalog_edition_id": 4,
+   "end_year": 2095,
+   "key": "2094-2095",
+   "label": "SYNTHETIC 2094-2095 Catalog",
+   "provenance_id": 100,
+   "publication_status": "published",
+   "published_at": "2091-01-15T12:00:00Z",
+   "start_year": 2094,
+   "university_id": 3
+  },
+  "catalog_edition_ids": [
+   4
+  ],
+  "major": {
+   "catalog_edition_id": 4,
+   "degree_designation": "BS",
+   "kind": "major",
+   "program_edition_id": 7,
+   "program_id": 6,
+   "program_key": "minor-selector-computing",
+   "provenance_id": 129,
+   "title": "SYNTHETIC Computing BS",
+   "total_units_x100": null,
+   "university_id": 3
+  },
+  "minor": {
+   "catalog_edition_id": 4,
+   "degree_designation": null,
+   "kind": "minor",
+   "program_edition_id": 9,
+   "program_id": 8,
+   "program_key": "minor-selector-mathematics",
+   "provenance_id": 131,
+   "title": "SYNTHETIC Mathematics minor",
+   "total_units_x100": null,
+   "university_id": 3
+  },
+  "spec": {
+   "catalog_edition_id": 4,
+   "major_program_edition_id": 7,
+   "minor_program_edition_id": 9
+  },
+  "university": {
+   "key": "minor-selector-synthetic",
+   "name": "SYNTHETIC University minor-selector-synthetic (test fixture, not a real catalog)",
+   "short_name": null,
+   "university_id": 3
+  }
+ },
+ "proposed_plan": {
+  "catalog_edition_id": 4,
+  "major_program_edition_id": 7,
+  "minor_program_edition_id": 9
+ },
+ "proposed_progress": {
+  "general_education": {
+   "availability": "verified",
+   "catalog_edition_id": 4,
+   "counted_courses": [
+    45
+   ],
+   "definitive": true,
+   "message": "General education: met.",
+   "program_edition": null,
+   "reason": "requirement_met",
+   "requirements": [
+    {
+     "message": "Met (1 of 1 required parts complete).",
+     "provenance_id": 144,
+     "reason": "requirement_met",
+     "requirement_group_id": 17,
+     "requirement_set_id": 15,
+     "review_status": "verified",
+     "scope": "general_education",
+     "set_title": "SYNTHETIC general_education requirements",
+     "status": "satisfied",
+     "title": "SYNTHETIC Written communication"
+    }
+   ],
+   "scope": "general_education",
+   "shared_courses": [],
+   "status": "satisfied",
+   "tally": {
+    "not_satisfied": 0,
+    "partially_satisfied": 0,
+    "satisfied": 1,
+    "total": 1,
+    "undetermined": 0
+   },
+   "units": {
+    "certain_x100": 300,
+    "possible_x100": 0,
+    "required_x100": null
+   }
+  },
+  "graduation": {
+   "availability": "verified",
+   "catalog_edition_id": 4,
+   "counted_courses": [],
+   "definitive": true,
+   "message": "The graduation requirements: not met.",
+   "program_edition": null,
+   "reason": "not_met",
+   "requirements": [
+    {
+     "message": "Not met (0 of 1 required parts complete).",
+     "provenance_id": 146,
+     "reason": "not_met",
+     "requirement_group_id": 18,
+     "requirement_set_id": 16,
+     "review_status": "verified",
+     "scope": "graduation",
+     "set_title": "SYNTHETIC graduation requirements",
+     "status": "not_satisfied",
+     "title": "SYNTHETIC Graduation writing"
+    }
+   ],
+   "scope": "graduation",
+   "shared_courses": [],
+   "status": "not_satisfied",
+   "tally": {
+    "not_satisfied": 1,
+    "partially_satisfied": 0,
+    "satisfied": 0,
+    "total": 1,
+    "undetermined": 0
+   },
+   "units": {
+    "certain_x100": 0,
+    "possible_x100": 0,
+    "required_x100": null
+   }
+  },
+  "major": {
+   "availability": "verified",
+   "catalog_edition_id": 4,
+   "counted_courses": [
+    34,
+    39
+   ],
+   "definitive": true,
+   "message": "SYNTHETIC Computing BS (the major): partly met.",
+   "program_edition": {
+    "catalog_edition_id": 4,
+    "degree_designation": "BS",
+    "kind": "major",
+    "program_edition_id": 7,
+    "program_id": 6,
+    "program_key": "minor-selector-computing",
+    "provenance_id": 129,
+    "title": "SYNTHETIC Computing BS",
+    "total_units_x100": null,
+    "university_id": 3
+   },
+   "reason": "partially_met",
+   "requirements": [
+    {
+     "message": "Partly met (2 of 4 required parts complete).",
+     "provenance_id": 135,
+     "reason": "partially_met",
+     "requirement_group_id": 12,
+     "requirement_set_id": 11,
+     "review_status": "verified",
+     "scope": "major",
+     "set_title": "SYNTHETIC major requirements",
+     "status": "partially_satisfied",
+     "title": "SYNTHETIC Computing core"
+    }
+   ],
+   "scope": "major",
+   "shared_courses": [
+    39
+   ],
+   "status": "partially_satisfied",
+   "tally": {
+    "not_satisfied": 0,
+    "partially_satisfied": 1,
+    "satisfied": 0,
+    "total": 1,
+    "undetermined": 0
+   },
+   "units": {
+    "certain_x100": 600,
+    "possible_x100": 0,
+    "required_x100": null
+   }
+  },
+  "minor": {
+   "availability": "verified",
+   "catalog_edition_id": 4,
+   "counted_courses": [
+    39,
+    40
+   ],
+   "definitive": true,
+   "message": "SYNTHETIC Mathematics minor (the minor): partly met.",
+   "program_edition": {
+    "catalog_edition_id": 4,
+    "degree_designation": null,
+    "kind": "minor",
+    "program_edition_id": 9,
+    "program_id": 8,
+    "program_key": "minor-selector-mathematics",
+    "provenance_id": 131,
+    "title": "SYNTHETIC Mathematics minor",
+    "total_units_x100": null,
+    "university_id": 3
+   },
+   "reason": "partially_met",
+   "requirements": [
+    {
+     "message": "Met (2 of 2 required parts complete).",
+     "provenance_id": 139,
+     "reason": "requirement_met",
+     "requirement_group_id": 14,
+     "requirement_set_id": 13,
+     "review_status": "verified",
+     "scope": "minor",
+     "set_title": "SYNTHETIC minor requirements",
+     "status": "satisfied",
+     "title": "SYNTHETIC Calculus sequence"
+    },
+    {
+     "message": "Not met (choose 1: 0 counted).",
+     "provenance_id": 140,
+     "reason": "not_met",
+     "requirement_group_id": 15,
+     "requirement_set_id": 13,
+     "review_status": "verified",
+     "scope": "minor",
+     "set_title": "SYNTHETIC minor requirements",
+     "status": "not_satisfied",
+     "title": "SYNTHETIC Mathematics elective (choose 1)"
+    }
+   ],
+   "scope": "minor",
+   "shared_courses": [
+    39
+   ],
+   "status": "partially_satisfied",
+   "tally": {
+    "not_satisfied": 1,
+    "partially_satisfied": 0,
+    "satisfied": 1,
+    "total": 2,
+    "undetermined": 0
+   },
+   "units": {
+    "certain_x100": 600,
+    "possible_x100": 0,
+    "required_x100": null
+   }
+  },
+  "overall": {
+   "courses_counting": 4,
+   "courses_not_counting": 1,
+   "courses_undetermined": 0,
+   "distinct_units": {
+    "certain_x100": 1200,
+    "possible_x100": 0,
+    "required_x100": null
+   },
+   "double_counted_units_x100": 300,
+   "message": "The degree plan: partly met.",
+   "reason": "partially_met",
+   "requirement_uses": 5,
+   "rules_complete": true,
+   "shared_courses": [
+    39
+   ],
+   "status": "partially_satisfied"
+  },
+  "plan": {
+   "catalog_edition_id": 4,
+   "major_program_edition_id": 7,
+   "minor_program_edition_id": 9
+  },
+  "progress_version": 9,
+  "shared": [
+   {
+    "certain": true,
+    "counted_in": [
+     "major",
+     "minor"
+    ],
+    "course_code": "SYNR 30",
+    "course_id": 39,
+    "possible": [],
+    "possible_in": [],
+    "shared_by_policy": true,
+    "sharing_undetermined": false,
+    "uses": [
+     {
+      "course_code": "SYNR 30",
+      "course_id": 39,
+      "credit": {
+       "kind": "course_attempt",
+       "record_id": 22
+      },
+      "is_certain": true,
+      "kind": "primary",
+      "overlap_policy_id": null,
+      "reason": "applied_to_requirement",
+      "requirement_group_id": 12,
+      "requirement_option_id": 40,
+      "requirement_set_id": 11,
+      "requirement_title": "SYNTHETIC Computing core",
+      "scope": "major"
+     },
+     {
+      "course_code": "SYNR 30",
+      "course_id": 39,
+      "credit": {
+       "kind": "course_attempt",
+       "record_id": 22
+      },
+      "is_certain": true,
+      "kind": "shared_by_policy",
+      "overlap_policy_id": 1,
+      "reason": "applied_to_requirement",
+      "requirement_group_id": 14,
+      "requirement_option_id": 43,
+      "requirement_set_id": 13,
+      "requirement_title": "SYNTHETIC Calculus sequence",
+      "scope": "minor"
+     }
+    ]
+   }
+  ]
+ },
+ "requirements_added": [
+  {
+   "message": "Met (2 of 2 required parts complete).",
+   "provenance_id": 139,
+   "reason": "requirement_met",
+   "requirement_group_id": 14,
+   "requirement_set_id": 13,
+   "review_status": "verified",
+   "scope": "minor",
+   "set_title": "SYNTHETIC minor requirements",
+   "status": "satisfied",
+   "title": "SYNTHETIC Calculus sequence"
+  },
+  {
+   "message": "Not met (choose 1: 0 counted).",
+   "provenance_id": 140,
+   "reason": "not_met",
+   "requirement_group_id": 15,
+   "requirement_set_id": 13,
+   "review_status": "verified",
+   "scope": "minor",
+   "set_title": "SYNTHETIC minor requirements",
+   "status": "not_satisfied",
+   "title": "SYNTHETIC Mathematics elective (choose 1)"
+  }
+ ],
+ "requirements_removed": [],
+ "shared_credits": [
+  {
+   "certain": true,
+   "counted_in": [
+    "major",
+    "minor"
+   ],
+   "course_code": "SYNR 30",
+   "course_id": 39,
+   "possible": [],
+   "possible_in": [],
+   "shared_by_policy": true,
+   "sharing_undetermined": false,
+   "uses": [
+    {
+     "course_code": "SYNR 30",
+     "course_id": 39,
+     "credit": {
+      "kind": "course_attempt",
+      "record_id": 22
+     },
+     "is_certain": true,
+     "kind": "primary",
+     "overlap_policy_id": null,
+     "reason": "applied_to_requirement",
+     "requirement_group_id": 12,
+     "requirement_option_id": 40,
+     "requirement_set_id": 11,
+     "requirement_title": "SYNTHETIC Computing core",
+     "scope": "major"
+    },
+    {
+     "course_code": "SYNR 30",
+     "course_id": 39,
+     "credit": {
+      "kind": "course_attempt",
+      "record_id": 22
+     },
+     "is_certain": true,
+     "kind": "shared_by_policy",
+     "overlap_policy_id": 1,
+     "reason": "applied_to_requirement",
+     "requirement_group_id": 14,
+     "requirement_option_id": 43,
+     "requirement_set_id": 13,
+     "requirement_title": "SYNTHETIC Calculus sequence",
+     "scope": "minor"
+    }
+   ]
+  }
+ ],
+ "student_id": 8,
+ "uncovered_requirements": [
+  {
+   "message": "Not met (choose 1: 0 counted).",
+   "provenance_id": 140,
+   "reason": "not_met",
+   "requirement_group_id": 15,
+   "requirement_set_id": 13,
+   "review_status": "verified",
+   "scope": "minor",
+   "set_title": "SYNTHETIC minor requirements",
+   "status": "not_satisfied",
+   "title": "SYNTHETIC Mathematics elective (choose 1)"
+  }
+ ],
+ "unresolved": []
+}
